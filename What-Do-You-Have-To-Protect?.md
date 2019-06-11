@@ -1,3 +1,22 @@
+Ineffective cybersecurity results in a range of material economic, geopolitical, environmental, societal, and technological risks.  Review and discuss the following: 
+"The Global Risks Report 2019 - 14th Edition" [http://www3.weforum.org/docs/WEF_Global_Risks_Report_2019.pdf](http://www3.weforum.org/docs/WEF_Global_Risks_Report_2019.pdf)  pages 3, 4, 13, 
+
+Quote:
+```Technology continues to play a profound role in shaping the global
+risks landscape. Concerns about data fraud and cyber-attacks were
+prominent again in the GRPS, which also highlighted a number of other
+technological vulnerabilities: around two-thirds of respondents
+expect the risks associated with fake news and identity theft to
+increase in 2019, while three-fifths said the same about loss of privacy
+to companies and governments. There were further massive data
+breaches in 2018, new hardware weaknesses were revealed, and
+research pointed to the potential uses of artificial intelligence to
+engineer more potent cyberattacks. Last year also provided further evidence 
+that cyber-attacks pose risks to critical infrastructure, prompting countries 
+to strengthen their screening of cross-border partnerships on national 
+security grounds. 
+```
+
 Why should I care?  
 -----------------
  * Because these types of costly & intrusive incidents happen every day, and each is associated with attacks from one or another hostile actor.  For many hostile actors, this activity is just business.  
