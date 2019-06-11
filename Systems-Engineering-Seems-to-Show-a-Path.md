@@ -24,7 +24,7 @@ What might that kind of systems engineering look like?
 * Change or disrupt the attack surface  
 * Make unpredictability and deception user-transparent  
 
-"Cyber Resiliency Design Principles."  
+## Cyber Resiliency Design Principles.  
 **Cyber Resiliency Goals** [page 62]   
 * Anticipate  
 * Withstand  
