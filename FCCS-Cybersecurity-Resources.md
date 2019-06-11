@@ -1,5 +1,3 @@
-FCCS Cybersecurity Resources
-----------------------------
 * Recent Attacker Successes  
 * Potential Signals of An Active Threat  
 * What Do You Have To Protect?  
