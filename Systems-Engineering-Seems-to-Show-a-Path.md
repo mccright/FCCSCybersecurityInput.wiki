@@ -93,27 +93,23 @@ We might chose to:
 From: ISO 27000 Overview & Vocabulary 5th ed. 2018-02., page 10.  
 [https://standards.iso.org/ittf/PubliclyAvailableStandards/c073906_ISO_IEC_27000_2018_E.zip](https://standards.iso.org/ittf/PubliclyAvailableStandards/c073906_ISO_IEC_27000_2018_E.zip)  
 
-
 ## A Short List of Candidate Anti-Requirements  
-1)      The system must not send hostile inputs in HTTP responses.  
-  a.      The system must not enable unauthorized introduction of executable code as inputs.  
-  b.       The system must not include unauthorized executable code in HTTP responses.  
-  c.       The system must not support the execution of user-submitted SQL.  
-2)      The system must not permit anonymous user activities (i.e., hold every user unambiguously accountable for their actions).  
-3)      The system must not allow users to exceed their authorized access.  
-4)      The system must not reveal sensitive information in response to error conditions.  
-5)      The system must not omit error information from its logging  
-  a.     The system must not write executable code to logs.  
-  b.     The system must not write confidential content to any log unless verified and enforced access controls limit access to formally authorized parties.  
-6)      The system must not permit passing non-public information in clear text across non-Principal networks.  
-  a.     The system must not store or transmit passwords or PINs in clear text.  
-7)      The system must not permit unauthorized modification of application data.  
-  a.     The system must not permit unauthorized modification of application code.  
-8)      The system must not permit activities by any user who authenticated as another person (a hostile party using credentials that were not assigned to them).  
+1. The system must not send hostile inputs in HTTP responses.  
+  a. The system must not enable unauthorized introduction of executable code as inputs.  
+  b. The system must not include unauthorized executable code in HTTP responses.  
+  c. The system must not support the execution of user-submitted SQL.  
+2. The system must not permit anonymous user activities [i.e., hold every user unambiguously accountable for their actions].  
+3. The system must not allow users to exceed their authorized access.  
+4. The system must not reveal sensitive information in response to error conditions.  
+5. The system must not omit error information from its logging  
+  a. The system must not write executable code to logs.  
+  b. The system must not write confidential content to any log unless verified and enforced access controls limit access to formally authorized parties.  
+6. The system must not permit passing non-public information in clear text across non-Principal networks.  
+  a. The system must not store or transmit passwords or PINs in clear text.  
+7. The system must not permit unauthorized modification of application data.  
+  a. The system must not permit unauthorized modification of application code.  
+8. The system must not permit activities by any user who authenticated as another person (a hostile party using credentials that were not assigned to them).  
  
-
- 
-
 ## Metrics  
 **Interesting related quote about metrics:** 
 
