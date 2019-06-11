@@ -2,7 +2,8 @@ Ineffective cybersecurity results in a range of material economic, geopolitical,
 "The Global Risks Report 2019 - 14th Edition" [http://www3.weforum.org/docs/WEF_Global_Risks_Report_2019.pdf](http://www3.weforum.org/docs/WEF_Global_Risks_Report_2019.pdf)  pages 3, 4, 13, 
 
 Quote:
-```Technology continues to play a profound role in shaping the global
+```
+Technology continues to play a profound role in shaping the global
 risks landscape. Concerns about data fraud and cyber-attacks were
 prominent again in the GRPS, which also highlighted a number of other
 technological vulnerabilities: around two-thirds of respondents
