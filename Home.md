@@ -1,1 +1,18 @@
-Welcome to the FCCSCybersecurityInput wiki!
+In the context of your course about foundational concepts of computer science, these notes about cybersecurity are an attempt to introduce some highlights so that it can be integrated into the rest of your computer science curriculum.
+## Cybersecurity
+[網絡安全, الأمن السيبراني, Onlinesicherheit, साइबर सुरक्षा, sicurezza informatica, 사이버 보안, keselamatan siber, Cybersecurity, د سایبرسنیت, кибер-безопасности, shabakada internetka, சைபர்], an ninh mạng, ukuphepha kwe-cyber]   
+[Trad Chinese, Arabic, German, Hindi, Italian, Korean, Malay, Norwegian, Pashto, Russian, Somali, Tamil, Vietnamese, and Zulu]  
+Cybersecurity is associated with our global connectivity.  
+
+(Social, ethical, and legal issues)  
+Why is it important to manage risk well?  
+ * Our customers rely on it.  
+ * Our shareholders expect it.  
+ * Regulators demand it.  
+ * Rating agencies look for it.  
+ * In some contexts, 
+    * Individual health and safety depend upon it.  
+    * Societal cohesion is supported by it.  
+    * Science & technological evolution depend upon it.  
+    * The administration and enforcement of laws...  
+    * Democracy itself...  
