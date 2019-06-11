@@ -104,7 +104,7 @@ From: ISO 27000 Overview & Vocabulary 5th ed. 2018-02., page 10.
 5. The system must not omit error information from its logging  
   a. The system must not write executable code to logs.  
   b. The system must not write confidential content to any log unless verified and enforced access controls limit access to formally authorized parties.  
-6. The system must not permit passing non-public information in clear text across non-Principal networks.  
+6. The system must not perpmit passing non-public information in clear text across non-company networks.  
   a. The system must not store or transmit passwords or PINs in clear text.  
 7. The system must not permit unauthorized modification of application data.  
   a. The system must not permit unauthorized modification of application code.  
