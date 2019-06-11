@@ -16,8 +16,9 @@ research pointed to the potential uses of artificial intelligence to
 engineer more potent cyberattacks. Last year also provided further evidence 
 that cyber-attacks pose risks to critical infrastructure, prompting countries 
 to strengthen their screening of cross-border partnerships on national 
-security grounds. ["The Global Risks Report 2019 - 14th Edition" page 13](http://www3.weforum.org/docs/WEF_Global_Risks_Report_2019.pdf)  
+security grounds.  
 ```
+See: [The Global Risks Report 2019 - 14th Edition](http://www3.weforum.org/docs/WEF_Global_Risks_Report_2019.pdf). page 13  
 
 *Why should I care?*  
 -----------------
