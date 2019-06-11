@@ -14,7 +14,7 @@
  [https://www.wired.co.uk/article/whats-app-hacked](https://www.wired.co.uk/article/whats-app-hacked)  
 
 ### 'Cybersecurity' - What is it?  
-Discuss the breadth of this topic: [https://en.wikipedia.org/wiki/Category:Computer_security](https://en.wikipedia.org/wiki/Category:Computer_security)  
+Discuss the breadth of this topic: [https://en.wikipedia.org/wiki/Computer_security](https://en.wikipedia.org/wiki/Computer_security) and [https://en.wikipedia.org/wiki/Category:Computer_security](https://en.wikipedia.org/wiki/Category:Computer_security)  
 
 RESOURCES 
 ------------------- 
