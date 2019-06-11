@@ -1,5 +1,3 @@
-### Machine Learning/AI Attack families  
----------------------------------------
  * DeepFool  
  * Fast gradient method  
  * Basic iterative method  
