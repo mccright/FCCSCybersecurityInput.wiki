@@ -93,3 +93,65 @@ We might chose to:
 From: ISO 27000 Overview & Vocabulary 5th ed. 2018-02., page 10.  
 [https://standards.iso.org/ittf/PubliclyAvailableStandards/c073906_ISO_IEC_27000_2018_E.zip](https://standards.iso.org/ittf/PubliclyAvailableStandards/c073906_ISO_IEC_27000_2018_E.zip)  
 
+
+## A Short List of Candidate Anti-Requirements  
+1)      The system must not send hostile inputs in HTTP responses.  
+  a.      The system must not enable unauthorized introduction of executable code as inputs.  
+  b.       The system must not include unauthorized executable code in HTTP responses.  
+  c.       The system must not support the execution of user-submitted SQL.  
+2)      The system must not permit anonymous user activities (i.e., hold every user unambiguously accountable for their actions).  
+3)      The system must not allow users to exceed their authorized access.  
+4)      The system must not reveal sensitive information in response to error conditions.  
+5)      The system must not omit error information from its logging  
+  a.     The system must not write executable code to logs.  
+  b.     The system must not write confidential content to any log unless verified and enforced access controls limit access to formally authorized parties.  
+6)      The system must not permit passing non-public information in clear text across non-Principal networks.  
+  a.     The system must not store or transmit passwords or PINs in clear text.  
+7)      The system must not permit unauthorized modification of application data.  
+  a.     The system must not permit unauthorized modification of application code.  
+8)      The system must not permit activities by any user who authenticated as another person (a hostile party using credentials that were not assigned to them).  
+ 
+
+ 
+
+## Metrics  
+**Interesting related quote about metrics:** 
+
+     "...measured data does not need to be perfect, 
+      provided that it contains the information required, 
+      is adequately correct and practically measurable."
+
+From “Risk-Driven Security Metrics in Agile Software Development.” R.M.Savola, S.Fruhwirth, & A.Pietikainen, 06-28-2012, p. 1682, Journal of Universal Computer Science. [http://www.jucs.org/jucs_18_12/risk_driven_security_metrics/jucs_18_12_1679_1702_savola.pdf](http://www.jucs.org/jucs_18_12/risk_driven_security_metrics/jucs_18_12_1679_1702_savola.pdf)
+
+Also from the same paper/same page, a table of key security metric concepts:
+
+     +------------------------+---------------------------------------------+
+     |Security Objective (SO) | High-level statements of intent to counter  |
+     |                        | identified threats and/or satisfy identified|
+     |                        | security policies and/or assumptions.       |
+     +------------------------+---------------------------------------------+
+     |Security Requirement    | Requirement, stated in a standardized       |
+     |(SR)                    | language, that is meant to contribute to    |
+     |                        | achieving the SOs.                          |
+     +------------------------+---------------------------------------------+
+     |Security Control (SC)   | Means of managing risk, which can be        |
+     |                        | administrative, technical, management, or   |
+     |                        | legal in nature.                            |
+     +------------------------+---------------------------------------------+
+     |Security Correctness    | Assurance that security controls have been  |
+     |                        | correctly implemented in the SuI, and the   |
+     |                        | system, its components, interfaces, and the |
+     |                        | processed data meet the sec. requirements.  |
+     +------------------------+---------------------------------------------+
+     |Security Effectiveness  | Assurance that the stated SOs are met in the|
+     |                        | SuI and the expectations for resiliency in  |
+     |                        | the use environment are satisfied in the    |
+     |                        | presence of actual security risks.          |
+     +------------------------+---------------------------------------------+
+     |Security Efficiency     | Assurance that the adequate security quality|
+     |                        | has been achieved in the SuI, meeting the   |
+     |                        | resource, time and cost constraints.        |
+     +------------------------+---------------------------------------------+
+     "SuI" (System under Investigation)
+
+## What might be some metrics relevant to your environments?
