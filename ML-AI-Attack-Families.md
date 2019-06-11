@@ -1,0 +1,38 @@
+### Machine Learning/AI Attack families  
+---------------------------------------
+ * DeepFool  
+ * Fast gradient method  
+ * Basic iterative method  
+ * Projected gradient descent  
+ * Jacobian saliency map  
+ * Universal perturbation  
+ * Virtual adversarial method  
+ * C&W L_2 and L_inf attacks  
+ * NewtonFool  
+ * Elastic net attack  
+ * Spatial transformations attack  
+ * Query-efficient black-box attack  
+ * Zeroth-order optimization attack  
+ * Decision-based attack  
+ * Adversarial patch  
+
+This also represents another target for mature and advanced hostile activity.  Abuse via ML/AI have been a thing for quite a while.  
+
+IBM published a suite of ML & classifier attacks and defensive methods, and some additional work on detection, and it remains an active project: [https://github.com/IBM/adversarial-robustness-toolbox](https://github.com/IBM/adversarial-robustness-toolbox) & [https://adversarial-robustness-toolbox.readthedocs.io/en/latest/index.html](https://adversarial-robustness-toolbox.readthedocs.io/en/latest/index.html)  
+
+* ML Attacks: [https://adversarial-robustness-toolbox.readthedocs.io/en/latest/modules/attacks.html](https://adversarial-robustness-toolbox.readthedocs.io/en/latest/modules/attacks.html)  
+* Classifier Attacks: [https://adversarial-robustness-toolbox.readthedocs.io/en/latest/modules/classifiers.html#](https://adversarial-robustness-toolbox.readthedocs.io/en/latest/modules/classifiers.html#)   
+* Defenses: [https://adversarial-robustness-toolbox.readthedocs.io/en/latest/modules/defences.html](https://adversarial-robustness-toolbox.readthedocs.io/en/latest/modules/defences.html)  
+* Detection: [https://adversarial-robustness-toolbox.readthedocs.io/en/latest/modules/detection.html](https://adversarial-robustness-toolbox.readthedocs.io/en/latest/modules/detection.html)  
+
+The links to supporting resources throughout these materials.  
+
+There is a good high-level primer on this topic at:  
+"Breaking neural networks with adversarial attacks -- Are the machine learning models we use intrinsically flawed?"  
+[https://towardsdatascience.com/breaking-neural-networks-with-adversarial-attacks-f4290a9a45aa](https://towardsdatascience.com/breaking-neural-networks-with-adversarial-attacks-f4290a9a45aa)  
+By Anant Jain, 02-09-2019.  
+
+There is an excellent history of this topic at:  
+"Wild Patterns: Ten Years After the Rise of Adversarial Machine Learning."  
+[https://pralab.diee.unica.it/sites/default/files/biggio18-pr.pdf](https://pralab.diee.unica.it/sites/default/files/biggio18-pr.pdf)  
+By Battista Biggio & Fabio Rolia
