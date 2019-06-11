@@ -1,4 +1,4 @@
-* Recent Attacker Successes [https://github.com/mccright/FCCSCybersecurityInput/wiki/Recent-Attacker-Successes](https://github.com/mccright/FCCSCybersecurityInput/wiki/Recent-Attacker-Successes)  
+* [Recent Attacker Successes](https://github.com/mccright/FCCSCybersecurityInput/wiki/Recent-Attacker-Successes)  
 * Potential Signals of An Active Threat  
 * What Do You Have To Protect?  
 * Why Should I Care?  
