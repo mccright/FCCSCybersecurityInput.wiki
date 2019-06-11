@@ -8,6 +8,9 @@ Cybersecurity is associated with our global connectivity.
 safe-enough use of internet-connected systems,  
 including people, processes, hardware, software and data,  
 in the face of cyberattack.  
+Cybersecurity is quality that resists negative outcomes associated with active and/or passive attacks and attackers.  
+Traditional quality assurance practices generally do not address many relevant hostile behaviors.  
+Hostile actors will try to exploit weaknesses in your infrastructure and operations.  
 
 Use these two resources to frame a quick discussion about the breadth of this topic: [https://en.wikipedia.org/wiki/Computer_security](https://en.wikipedia.org/wiki/Computer_security) and [https://en.wikipedia.org/wiki/Category:Computer_security](https://en.wikipedia.org/wiki/Category:Computer_security)  
 
