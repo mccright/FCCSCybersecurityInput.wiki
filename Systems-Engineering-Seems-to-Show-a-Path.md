@@ -151,3 +151,15 @@ Also from the same paper/same page, a table of key security metric concepts:
      "SuI" (System under Investigation)
 
 ## What might be some metrics relevant to your environments?
+
+
+## LEARNER Resources:  
+"**NIST SP 800-160 Vol. 1.**" *Systems Security Engineering: Considerations for a Multidisciplinary Approach in the Engineering of Trustworthy Secure Systems.*  Date Originally Published: November 2016 (Last updated 3/21/2018) 
+By Ron Ross (NIST), Michael McEvilley (MITRE), Janet Oren (Legg Mason)  
+Volume 1 addresses the engineering-driven perspective and actions necessary to develop more defensible and survivable systems, inclusive of the machine, physical, and human components that compose the systems and the capabilities and services delivered by those systems.  [https://csrc.nist.gov/publications/detail/sp/800-160/vol-1/final](https://csrc.nist.gov/publications/detail/sp/800-160/vol-1/final)  
+"**NIST SP 800-160 Vol. 2 (DRAFT).**" *Systems Security Engineering: Cyber Resiliency Considerations for the Engineering of Trustworthy Secure Systems.*  Date Published: March 2018  
+By Ron Ross (NIST), Richard Graubart (MITRE), Deborah Bodeau (MITRE), Rosalie McQuaid (MITRE)  
+Volume 2 addresses cyber resiliency considerations for two important, yet distinct communities of interest:  
+* Organizations conducting new development of IT component products, systems, and services; and
+* Organizations with legacy systems (installed base) currently carrying out day-to-day missions and business functions.  
+[https://csrc.nist.gov/publications/detail/sp/800-160/vol-2/draft](https://csrc.nist.gov/publications/detail/sp/800-160/vol-2/draft)  
