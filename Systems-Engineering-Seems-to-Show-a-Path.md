@@ -160,6 +160,6 @@ Volume 1 addresses the engineering-driven perspective and actions necessary to d
 "**NIST SP 800-160 Vol. 2 (DRAFT).**" *Systems Security Engineering: Cyber Resiliency Considerations for the Engineering of Trustworthy Secure Systems.*  Date Published: March 2018  
 By Ron Ross (NIST), Richard Graubart (MITRE), Deborah Bodeau (MITRE), Rosalie McQuaid (MITRE)  
 Volume 2 addresses cyber resiliency considerations for two important, yet distinct communities of interest:  
-* Organizations conducting new development of IT component products, systems, and services; and
-* Organizations with legacy systems (installed base) currently carrying out day-to-day missions and business functions.  
+Organizations conducting new development of IT component products, systems, and services; and  
+Organizations with legacy systems (installed base) currently carrying out day-to-day missions and business functions.  
 [https://csrc.nist.gov/publications/detail/sp/800-160/vol-2/draft](https://csrc.nist.gov/publications/detail/sp/800-160/vol-2/draft)  
