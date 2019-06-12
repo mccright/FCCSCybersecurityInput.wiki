@@ -1,13 +1,13 @@
-* Mature Cybercrime Ecosystem  
+* *Mature Cybercrime Ecosystem*  
    * Costly & intrusive incidents happen every day, and each is associated with attacks from one or another hostile actor.  For most hostile actors, this activity is just *business*.  
    * Hostile actors have a range of motivations, including, but not limited to: money/profit, espionage (industrial, nation-state, or other), blackmail, destruction (data, or capability), exploitation, revenge, political gains, hactivism, terrorism & more.  
    * Hostile actors have a range of personas, including, but not limited to: nation-state espionage, non-nation-state espionage, cyber-criminal (targeted), cyber-criminal (broad-based), insider, hacktivist, terrorist, nuisance.  
-* Increasingly Interconnected Systems  
+* *Increasingly Interconnected Systems*  
   * The systems used to deliver the 'stuff' and services that we all consider part of our daily lives continue to grow more complex and interdependent.  
   * That complexity and interdependency results in more attack surface.  
     * That increasing attack surface provides adversaries expanding opportunities to exploit vulnerabilities.  
     * Common design & implementation practices continue to produce weaknesses and deficiencies in the components of the underlying systems that we build and deploy.  
-* Vulnerabilities are all too common.  
+* *Vulnerabilities are all too common*  
   * Example: US-CERT Weekly Vulnerability Summaries [https://www.us-cert.gov/ncas/bulletins](https://www.us-cert.gov/ncas/bulletins) and their other data feeds [https://cve.mitre.org/cve/data_feeds.html](https://cve.mitre.org/cve/data_feeds.html)  
   * Example: "Microsoft warns of time-travelling equation exploit – are you safe?" 10 Jun 2019 Arbitrary code execution via EQNEDT32.EXE [https://nakedsecurity.sophos.com/2019/06/10/microsoft-warns-of-time-travelling-equation-exploit-are-you-safe/](https://nakedsecurity.sophos.com/2019/06/10/microsoft-warns-of-time-travelling-equation-exploit-are-you-safe/) and [CVE-2017-11882](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-11882)  
 * Much effort goes into reactive security measures like intrusion or data loss detection and response capabilities.  
