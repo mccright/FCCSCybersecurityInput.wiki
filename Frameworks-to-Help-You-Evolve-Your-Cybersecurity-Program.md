@@ -41,9 +41,11 @@ EXAMPLE - NIST 800-53 Control Families:
 * System And Information Integrity  
 * System And Services Acquisition  
 
+BSIMM  
 
-LEARNER RESOURCES:
------------------
+LEARNER Resources:
+-----------------  
+OWASP Cheat Sheet Collection: [https://github.com/OWASP/CheatSheetSeries/blob/master/Index.md](https://github.com/OWASP/CheatSheetSeries/blob/master/Index.md)  
 "Threat Modeling Cheat Sheet (OWASP)" [https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/Threat_Modeling_Cheat_Sheet.md](https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/Threat_Modeling_Cheat_Sheet.md)  
 Mitre Att&ck threat list https://mitre.github.io/attack-navigator/enterprise/.  ATT&CK is a catalog of techniques and tactics that describe post-compromise adversary behavior on typical enterprise IT environments. The core use cases involve using the catalog to analyze, triage, compare, describe, relate, and share post-compromise adversary behavior.  See the descriptions of all 244 Attack Techniques at: https://attack.mitre.org/techniques/enterprise/; and the 13 more that are specific to mobile environments at: [https://attack.mitre.org/tactics/mobile/](https://attack.mitre.org/tactics/mobile/).  
 For a Q1 2019 Thread Overview using the MITRE ATT&CK framework, see: [https://www.rapid7.com/research/report/2019-q1-threat-report/#MITRE-ATTCK-Framework](https://www.rapid7.com/research/report/2019-q1-threat-report/#MITRE-ATTCK-Framework)  
