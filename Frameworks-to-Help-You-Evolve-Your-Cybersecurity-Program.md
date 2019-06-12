@@ -1,4 +1,4 @@
-##Process and Control Emphasis
+## Process and Control Emphasis
 *Readiness/Attack Resistance* amounts to some combination of controls:
   * directive
   * preventive
@@ -9,7 +9,7 @@
   * responsive
   * recovery
 
-##Example Frameworks
+## Example Frameworks
  * PCI DSS - Payment Card Industry Data Security Standard: [https://www.pcisecuritystandards.org/pci_security/standards_overview and https://www.pcisecuritystandards.org/document_library](https://www.pcisecuritystandards.org/pci_security/standards_overview and https://www.pcisecuritystandards.org/document_library)  
  * ISO 27001/27002 (paywall) ISO/IEC 27000 family - Information security management systems: [https://www.iso.org/isoiec-27001-information-security.html](https://www.iso.org/isoiec-27001-information-security.html)  
  * CIS Critical Security Controls - Center for Internet Security Best Practices (Controls & Benchmarks): [https://www.cisecurity.org/cybersecurity-best-practices/](https://www.cisecurity.org/cybersecurity-best-practices/)  
