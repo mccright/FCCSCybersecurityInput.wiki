@@ -81,19 +81,19 @@ From: ISO 27000 Overview & Vocabulary 5th ed. 2018-02., page 11.
  
 ## Build Security In Maturity Model (BSIMM)  
 BSIMM is a software security framework used to organize 116 activities in 12 practices organized into four domains.  
-**Governance**  
+* **Governance**  
 1. Strategy & Metrics (SM)  
 2. Compliance & Policy (CP)  
 3. Training (T)  
-**Intelligence**  
+* **Intelligence**  
 4. Attack Models (AM)  
 5. Security Features & Design (SFD)  
 6. Standards & Requirements (SR)  
-**SSDL Touchpoints**  
+* **SSDL Touchpoints**  
 7. Architecture Analysis (AA)  
 8. Code Review (CR)  
 9. Security Testing (ST)  
-**Deployment**  
+* **Deployment**  
 10. Penetration Testing (PT)  
 11. Software Environment (SE)  
 12. Configuration Management & Vulnerability Management (CMVM)  
