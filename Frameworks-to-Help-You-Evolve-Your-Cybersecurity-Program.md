@@ -17,7 +17,7 @@
  (employs NIST SP 800-53 rev. 4: 1,683 specific Controls organized into 257 Control Sections, rolled up into 17 Control Families)  
  * Financial Services Sector "Cybersecurity Profile:" [https://www.fsscc.org/Financial-Sector-Cybersecurity-Profile](https://www.fsscc.org/Financial-Sector-Cybersecurity-Profile) 280 "diagnostic statements"  
  * OASIS  
-
+  
 
 EXAMPLE - NIST 800-53 Control Families:
 -------------------------------------
@@ -40,8 +40,29 @@ EXAMPLE - NIST 800-53 Control Families:
 * System And Communications Protection  
 * System And Information Integrity  
 * System And Services Acquisition  
-
-BSIMM  
+  
+ 
+EXAMPLE - Build Security In Maturity Model (BSIMM)  
+--------------------------------------------------
+BSIMM is a software security framework used to organize 116 activities in 12 practices organized into four domains.  
+* **Governance**  
+1. Strategy & Metrics (SM)  
+2. Compliance & Policy (CP)  
+3. Training (T)  
+* **Intelligence**  
+4. Attack Models (AM)  
+5. Security Features & Design (SFD)  
+6. Standards & Requirements (SR)  
+* **SSDL Touchpoints**  
+7. Architecture Analysis (AA)  
+8. Code Review (CR)  
+9. Security Testing (ST)  
+* **Deployment**  
+10. Penetration Testing (PT)  
+11. Software Environment (SE)  
+12. Configuration Management & Vulnerability Management (CMVM)  
+[https://www.bsimm.com/framework.html](https://www.bsimm.com/framework.html) and [https://www.bsimm.com/content/dam/bsimm/reports/bsimm9.pdf](https://www.bsimm.com/content/dam/bsimm/reports/bsimm9.pdf)  
+ 
 
 LEARNER Resources:
 -----------------  
