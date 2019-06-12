@@ -15,3 +15,8 @@
  * A more holistic approach can make our systems more attack-resistant; capable of limiting the damage from disruptions, modification, breach, 'injury,' and other threats.  
  * It can also help make our systems and services more resilient -- more able to continue support of critical missions and business functions after they are compromised.  
 REFERENCE: "Rethinking Cybersecurity from the Inside Out." By: Ron Ross, November 15, 2016. [https://www.nist.gov/blogs/taking-measure/rethinking-cybersecurity-inside-out](https://www.nist.gov/blogs/taking-measure/rethinking-cybersecurity-inside-out)  
+
+LEARNER Resources: 
+-----------------  
+Mitre Att&ck threat list: [https://mitre-attack.github.io/attack-navigator/enterprise/](https://mitre-attack.github.io/attack-navigator/enterprise/)  
+Common Attack Pattern Enumeration and Classification (CAPEC™) Taxonomy [http://capec.mitre.org/data/](http://capec.mitre.org/data/)  
