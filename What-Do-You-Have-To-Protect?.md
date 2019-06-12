@@ -35,6 +35,9 @@ See: [The Global Risks Report 2019 - 14th Edition](http://www3.weforum.org/docs/
   * That complexity and interdependency results in more attack surface.  
     * That increasing attack surface provides adversaries expanding opportunities to exploit vulnerabilities.  
     * Common design & implementation practices continue to produce weaknesses and deficiencies in the components of the underlying systems that we build and deploy.  
+* Vulnerabilities are all too common.  
+  * Example: US-CERT Weekly Vulnerability Summaries [https://www.us-cert.gov/ncas/bulletins](https://www.us-cert.gov/ncas/bulletins) and their other data feeds [https://cve.mitre.org/cve/data_feeds.html](https://cve.mitre.org/cve/data_feeds.html)  
+  * Example: "Microsoft warns of time-travelling equation exploit – are you safe?" 10 Jun 2019 Arbitrary code execution via EQNEDT32.EXE [https://nakedsecurity.sophos.com/2019/06/10/microsoft-warns-of-time-travelling-equation-exploit-are-you-safe/](https://nakedsecurity.sophos.com/2019/06/10/microsoft-warns-of-time-travelling-equation-exploit-are-you-safe/) and [CVE-2017-11882](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-11882)  
 * Much effort goes into reactive security measures like intrusion or data loss detection and response capabilities.  
   * Reactive measures fail to address the foundational risk management challenges that require a holistic approach based on sound systems security engineering techniques and security design principles.  
  * A more holistic approach can make our systems more attack-resistant; capable of limiting the damage from disruptions, modification, breach, 'injury,' and other threats.  
