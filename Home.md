@@ -12,9 +12,24 @@ Hostile actors try to exploit weaknesses in organization's infrastructure and op
 Cybersecurity is quality that resists negative outcomes associated with active and/or passive attacks and attackers.  
 Traditional quality assurance practices generally do not address many relevant hostile behaviors.  
 
-Use these two resources to frame a quick discussion about the breadth of this topic: [https://en.wikipedia.org/wiki/Computer_security](https://en.wikipedia.org/wiki/Computer_security) and [https://en.wikipedia.org/wiki/Category:Computer_security](https://en.wikipedia.org/wiki/Category:Computer_security)  
+### 'Cybersecurity' - What is it?  
+*Cybersecurity* is about managing software, hardware, and operations vulnerabilities,  
+resisting, detecting & responding to attacks,  
+remaining resilient under attack, and  
+maintaining processes that deliver desired capabilities,  as well as  
+effectively communicating current posture to all those who need to know.  
+This is different than "security technology" (like a firewall, or antivirus, or some crypto protocol). A security feature can be one way to tackle a given cybersecurity risk in technology & operations, but security technology is materially insufficient in our interconnected world.  
+Security is one of the 'qualities' of our technology-enabled world today -- one of many essential qualities.  
+Attackers attack.  
+All facets of every system are candidates for attack -- with special attention to weaknesses.  
+Cybersecurity qualities resist active and passive attackers.  
+  
 
-(Social, ethical, and legal issues)  
+Use these two resources to frame a quick discussion about the breadth of this topic: [https://en.wikipedia.org/wiki/Computer_security](https://en.wikipedia.org/wiki/Computer_security) and [https://en.wikipedia.org/wiki/Category:Computer_security](https://en.wikipedia.org/wiki/Category:Computer_security)  
+  
+
+Effective cybersecurity is bound up in a complex technical, social, ethical, and legal ecosystem.  
+  
 Why is it important to manage risk well?  
  * Our customers rely on it.  
  * Our shareholders expect it.  
