@@ -20,13 +20,13 @@ REFERENCE: "Rethinking Cybersecurity from the Inside Out." By: Ron Ross, Novembe
 Risks in Context:  
 ----------------  
 Cybersecurity Risk In Context:  
-![InfoSec Risk In Context](https://github.com/mccright/FCCSCybersecurityInput/blob/master/InfoSec-Risk-In-Context.png "InfoSec-Risk-In-Context")  
+![InfoSec Risk In Context](https://github.com/mccright/FCCSCybersecurityInput/blob/master/images/InfoSec-Risk-In-Context.png "InfoSec-Risk-In-Context")  
   
 Risk Continuum Raw:  
-![Risk Continuum Raw](https://github.com/mccright/FCCSCybersecurityInput/blob/master/Risk-Continuum-1.png "Risk Continuum Raw")  
+![Risk Continuum Raw](https://github.com/mccright/FCCSCybersecurityInput/blob/master/images/Risk-Continuum-1.png "Risk Continuum Raw")  
   
 Risk Continuum Example:  
-![Risk Continuum Example](https://github.com/mccright/FCCSCybersecurityInput/blob/master/Risk-Continuum-2.png "Risk Continuum Example")  
+![Risk Continuum Example](https://github.com/mccright/FCCSCybersecurityInput/blob/master/images/Risk-Continuum-2.png "Risk Continuum Example")  
   
 
 LEARNER Resources: 
