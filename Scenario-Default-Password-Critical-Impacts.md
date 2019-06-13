@@ -1,4 +1,4 @@
-Scenario #2 - Default Password - Critical Impacts  
+Scenario #2 - Default Password - CI/CD Pipeline Infrastructure  
 -------------------------------------------------
 FGFG development teams depend on a small group of infrastructure specialists to install and maintain the systems supporting all aspects of their software development lifecycle (SDLC) including their CI/CD pipeline.  
 
