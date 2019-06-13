@@ -22,8 +22,6 @@ SonarQube Login:
 SonarQube Login Success!: 
 ![SonarQube Login Success!](Sonar-3-logged-in.png "SonarQube Login Success!")
 
-Inline-style:  
-![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
 Rich Information about Application Flaws:  
 ![Rich Information about Application Flaws](Sonar-3b-View-Rich-Info-Bugs.png "Rich Information about Application Flaws")  
 
