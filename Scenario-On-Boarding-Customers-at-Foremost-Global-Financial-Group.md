@@ -1,18 +1,18 @@
 Scenario #1: On-Boarding Customers at 'Foremost Global Financial Group' (FGFG)
 ----------------------------------------------------------------------
-Foremost is a global financial services enterprise.  
-FGFG provides organizations and individuals investment, insurance, retirement products and services.  
-FGFG maintains a global customer base.  
-Our scenario is associated with their retirement services division (FRS).  
-Retirement products and services are regulated by national & state governments.  
-The retirement products and services is competitive & evolving rapidly.  Providers are driven to reduce internal/operational expenses while at the same time providing positive interactions with covered employees at every contact point (browser, mobile device, phone, and surface mail).  
-Employers contract with FRS on behalf of their employees.  
-Employees may get a range of retirement investment opportunities -- generally FRS customers choose to enable a default monthly contribution from & for each employee.  Employees would need to opt-out if that was their desire.  Therefore, most employee's FRS accounts tend to accumulate money.  
+* Foremost is a global financial services enterprise.  
+* FGFG provides organizations and individuals investment, insurance, retirement products and services.  
+* FGFG maintains a global customer base.  
+* Our scenario is associated with their retirement services division (FRS).  
+* Retirement products and services are regulated by national & state governments.  
+* The retirement products and services is competitive & evolving rapidly.  Providers are driven to reduce internal/operational expenses while at the same time providing positive interactions with covered employees at every contact point (browser, mobile device, phone, and surface mail).  
+* Employers contract with FRS on behalf of their employees.  
+* Employees may get a range of retirement investment opportunities -- generally FRS customers choose to enable a default monthly contribution from & for each employee.  Employees would need to opt-out if that was their desire.  Therefore, most employee's FRS accounts tend to accumulate money.  
 
-In the process, employers share a collection of demographic information about each of their employees.  
-The nature of that data also makes this business the target of national & state privacy/data security laws and regulations.  
-In financial services, it is critically important to link only the authorized individual(s) to any given account, and to maintain strong resistance to granting anyone else access to that account.  
-Because it is impossible to 'know' the party on the other end of any Internet-enabled interaction, the initial customer 'on-boarding' process can be a high-risk interaction in some business contexts.  
+* In the process, employers share a collection of demographic information about each of their employees.  
+* The nature of that data also makes this business the target of national & state privacy/data security laws and regulations.  
+* **In financial services, it is critically important to link only the authorized individual(s) to any given account, and to maintain strong resistance to granting anyone else access to that account.**  
+* *Because it is impossible to 'know' the party on the other end of any Internet-enabled interaction, the initial customer 'on-boarding' process can be a high-risk interaction in some business contexts.*  
 
 FRS uses the employer-supplied demographic data to help identify given individuals when they initially point their browser at the FRS web site or download the FRS mobile app, and traverse a 'question-answer' on-boarding process to establish a new FGFG identity and link that new identity to their pre-established retirement account.
 
