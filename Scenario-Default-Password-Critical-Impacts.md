@@ -8,7 +8,7 @@ FGFG development uses [SonarQube](https://www.sonarqube.org/) to help automatica
 
 It is an excellent, widely used platform.  
 SonarQube:  
-![SonarQube](Sonar-1.png "SonarQube")  
+![SonarQube](https://github.com/mccright/FCCSCybersecurityInput/blob/master/images/Sonar-1.png "SonarQube")  
 
 
 And with a little neglect, it can become a serious platform.  
@@ -19,29 +19,29 @@ Unfortunately, they did not change the default administrator password.
 Tony was familiar with the Google and quickly found and then tried the default password for the Sonar admin. It worked.  He was then logged in as the system administrator.  
 
 SonarQube Login:  
-![SonarQube Login](Sonar-2-login.png "SonarQube Login")  
+![SonarQube Login](https://github.com/mccright/FCCSCybersecurityInput/blob/master/images/Sonar-2-login.png "SonarQube Login")  
 SonarQube Login Success!:  
-![SonarQube Login Success!](Sonar-3-logged-in.png "SonarQube Login Success!")  
+![SonarQube Login Success!](https://github.com/mccright/FCCSCybersecurityInput/blob/master/images/Sonar-3-logged-in.png "SonarQube Login Success!")  
 
 Rich Information about Application Flaws:  
-![Rich Information about Application Flaws](Sonar-3b-View-Rich-Info-Bugs.png "Rich Information about Application Flaws")  
+![Rich Information about Application Flaws](https://github.com/mccright/FCCSCybersecurityInput/blob/master/images/Sonar-3b-View-Rich-Info-Bugs.png "Rich Information about Application Flaws")  
 
 SonarQube Configuration:  
-![SonarQube Configuration](Sonar-4-admin-delete-all.png "SonarQube Configuration")  
+![SonarQube Configuration](https://github.com/mccright/FCCSCybersecurityInput/blob/master/images/Sonar-4-admin-delete-all.png "SonarQube Configuration")  
 
 Change the SonarQube Group Memberships:  
-![SonarQube Group Memberships](Sonar-5-admin-Change-Group-Members.png "SonarQube Group Members")  
+![SonarQube Group Memberships](https://github.com/mccright/FCCSCybersecurityInput/blob/master/images/Sonar-5-admin-Change-Group-Members.png "SonarQube Group Members")  
 
 SonarQube Configuration - Change-Permissions:  
-![SonarQube Configuration Change-Permissions](Sonar-6-admin-Change-Permissions.png "SonarQube Configuration Change-Permissions")  
+![SonarQube Configuration Change-Permissions](https://github.com/mccright/FCCSCybersecurityInput/blob/master/images/Sonar-6-admin-Change-Permissions.png "SonarQube Configuration Change-Permissions")  
 
 SonarQube Configuration -  Acquire DB Access:  
-![SonarQube Configuration Change-Permissions](Sonar-7-admin-db-access.png "SonarQube Configuration Acquire DB Access")  
+![SonarQube Configuration Change-Permissions](https://github.com/mccright/FCCSCybersecurityInput/blob/master/images/Sonar-7-admin-db-access.png "SonarQube Configuration Acquire DB Access")  
 
 We see that this platform includes assessment data for more than 8,000 applications.  It is a valuable and essential compliance platform.  
 
 Using his newfound access, Tony set the "Delete all analyses after" value to 1.  This setting will cause all but the most recent of existing analyses to be deleted...   
 
-Using the screen images, what other attack vectors do you see?  
-For each idea, what might be a likely expected negative outcome?  
+**Using the screen images, what other attack vectors do you see?**  
+**For each idea, what might be a likely expected negative outcome?**  
  
