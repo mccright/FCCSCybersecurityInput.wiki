@@ -7,20 +7,21 @@ The infrastructure specialists are a group of individuals with varying backgroun
 FGFG development uses [SonarQube](https://www.sonarqube.org/) to help automatically evaluate the quality of their software.  They also use it as evidence of their quality measurement practices during internal and external audits -- including regulatory audits.  
 
 It is an excellent, widely used platform.  
-SonarQube: 
-![SonarQube](Sonar-1.png "SonarQube")
+SonarQube:  
+![SonarQube](Sonar-1.png "SonarQube")  
 
 
 And with a little neglect, it can become a serious platform.  
-
+  
 It was a Friday, the last day of work for a disgruntled computer engineer - Tony.  He tried logging in as the SonarQube system administrator.  
 An inexperienced member of the infrastructure staff had installed the most recent Sonar upgrade.  
 Unfortunately, they did not change the default administrator password.  
-Tony was familiar with the Google and quickly found and then tried the default password for the Sonar admin. It worked.  He was then logged in as the system administrator.
-SonarQube Login: 
-![SonarQube Login](Sonar-2-login.png "SonarQube Login")
-SonarQube Login Success!: 
-![SonarQube Login Success!](Sonar-3-logged-in.png "SonarQube Login Success!")
+Tony was familiar with the Google and quickly found and then tried the default password for the Sonar admin. It worked.  He was then logged in as the system administrator.  
+
+SonarQube Login:  
+![SonarQube Login](Sonar-2-login.png "SonarQube Login")  
+SonarQube Login Success!:  
+![SonarQube Login Success!](Sonar-3-logged-in.png "SonarQube Login Success!")  
 
 Rich Information about Application Flaws:  
 ![Rich Information about Application Flaws](Sonar-3b-View-Rich-Info-Bugs.png "Rich Information about Application Flaws")  
@@ -43,4 +44,4 @@ Using his newfound access, Tony set the "Delete all analyses after" value to 1. 
 
 Using the screen images, what other attack vectors do you see?  
 For each idea, what might be a likely expected negative outcome?  
-
+ 
