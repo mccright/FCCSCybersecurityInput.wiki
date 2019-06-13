@@ -35,10 +35,10 @@ Change the SonarQube Group Memberships:
 SonarQube Configuration - Change-Permissions:  
 ![SonarQube Configuration Change-Permissions](https://github.com/mccright/FCCSCybersecurityInput/blob/master/images/Sonar-6-admin-Change-Permissions.png "SonarQube Configuration Change-Permissions")  
 
-SonarQube Configuration -  Acquire DB Access:  
-![SonarQube Configuration Change-Permissions](https://github.com/mccright/FCCSCybersecurityInput/blob/master/images/Sonar-7-admin-db-access.png "SonarQube Configuration Acquire DB Access")  
+SonarQube Configuration - Acquire Direct MySQL DB Access:  
+![SonarQube Configuration Acquire Direct MySQL DB Access](https://github.com/mccright/FCCSCybersecurityInput/blob/master/images/Sonar-7-admin-db-access.png "SonarQube Configuration Acquire Direct MySQL DB Access")  
 
-We see that this platform includes assessment data for more than 8,000 applications.  It is a valuable and essential compliance platform.  
+We see that this platform includes assessment data for more than 8,500 applications.  It is a valuable and essential compliance platform.  
 
 Using his newfound access, Tony set the "Delete all analyses after" value to 1.  This setting will cause all but the most recent of existing analyses to be deleted...   
 
