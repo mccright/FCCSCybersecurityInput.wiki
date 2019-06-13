@@ -8,4 +8,5 @@ Outline
 * [Other Approaches to Thinking About Your Risks](https://github.com/mccright/FCCSCybersecurityInput/wiki/Other-Approaches-to-Thinking-About-Your-Risks)  
 * [Frameworks to Help You Evolve Your Cybersecurity Program](https://github.com/mccright/FCCSCybersecurityInput/wiki/Frameworks-to-Help-You-Evolve-Your-Cybersecurity-Program)  
 * [Scenario: On-Boarding Customers at Foremost Global Financial Group - FGFG](https://github.com/mccright/FCCSCybersecurityInput/wiki/Scenario-On-Boarding-Customers-at-Foremost-Global-Financial-Group)  
+* [Scenario: Default Password in FGFG CI/CD Pipeline](https://github.com/mccright/FCCSCybersecurityInput/wiki/Scenario-Default-Password-Critical-Impacts)  
 * [Machine Learning/AI Attack Families](https://github.com/mccright/FCCSCybersecurityInput/wiki/ML-AI-Attack-Families)  
