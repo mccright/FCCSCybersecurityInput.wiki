@@ -1,0 +1,40 @@
+# Network Endpoints  
+[They represent a diverse universe of hardware, software, and operations - and assumptions about what is *good-enough* - that may or may not align with your needs]  
+* Mobile devices  
+* PCs and servers  
+* TVs  
+* Cameras 
+* Thermostats  
+* Clocks  
+* Picture *frames*  
+* Lights  
+* Door locks  
+* Garage Door Opener systems  
+* Access *gates*  
+* Monitoring/alarm Systems  
+* Cars, trucks, buses, trains, ships, and aircraft     
+* Utility meters  
+* Telecommunications infrastructure components  
+* Energy production, transmission and distribution infrastructure components  
+* Manufacturing infrastructure components  
+* ...much, much more
+
+## Key cybersecurity issues for many of these endpoints today:
+* Default passwords  
+* Weak passwords  
+* Defensive interfaces  
+* Vulnerability disclosure policies and processes  
+* Software/firmware update capabilities  
+* Reset processes  
+* Data leakage  
+* ...much more  
+
+*What is out there? - Shodan, search engine for Internet-connected devices [https://www.shodan.io/](https://www.shodan.io/), [https://www.shodan.io/explore](https://www.shodan.io/explore) and [Search for vulnerable Cisco router software](https://www.shodan.io/search?query=Cisco+IOS+Software%2C+IOS-XE+Software)  
+*Default Usernames, Passwords and IP Addresses for Surveillance Cameras.* 
+[https://www.a1securitycameras.com/technical-support/default-username-passwords-ip-addresses-for-surveillance-cameras/](https://www.a1securitycameras.com/technical-support/default-username-passwords-ip-addresses-for-surveillance-cameras/)  
+*How To Reset IP Security Cameras by Brands.* 
+[https://www.a1securitycameras.com/technical-support/how-to-reset-ip-security-cameras-by-brands/](https://www.a1securitycameras.com/technical-support/how-to-reset-ip-security-cameras-by-brands/)  
+*IP Cameras Default Passwords Directory.* By: Ethan Ace, Published on Feb 09, 2018 
+[https://ipvm.com/reports/ip-cameras-default-passwords-directory](https://ipvm.com/reports/ip-cameras-default-passwords-directory)  
+*Script to check IoT devices for default passwords.* 
+[https://information.rapid7.com/iotseeker.html](https://information.rapid7.com/iotseeker.html)  
