@@ -22,6 +22,7 @@
 ## Key cybersecurity issues for many of these endpoints today:
 * Default passwords  
 * Weak passwords  
+* Default configuration *assumes trust*
 * Defensive interfaces  
 * Vulnerability disclosure policies and processes  
 * Software/firmware update capabilities  
