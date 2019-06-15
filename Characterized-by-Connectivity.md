@@ -17,13 +17,14 @@
 * Telecommunications infrastructure components  
 * Energy production, transmission and distribution infrastructure components  
 * Manufacturing infrastructure components  
+* Massively shared '*cloud*' infrastructure  
 * ...much, much more
 
 ## Key cybersecurity issues for many of these endpoints today:
 * Default passwords  
 * Weak passwords  
-* Default configuration *assumes trust*
-* Defensive interfaces  
+* [*Default*] configurations *assuming trust*
+* Weak interface defenses  
 * Vulnerability disclosure policies and processes  
 * Software/firmware update capabilities  
 * Reset processes  
