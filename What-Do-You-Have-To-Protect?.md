@@ -29,4 +29,4 @@ See: [The Global Risks Report 2019 - 14th Edition](http://www3.weforum.org/docs/
  * Our shareholders/owners.  
  * Our regulatory compliance.  
  * Our ability to borrow money at a reasonable rate.  
- * And in some contexts, our health or even our life.
+ * And in some contexts, our property, our health or even our life.
