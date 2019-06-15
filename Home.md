@@ -3,7 +3,7 @@ In the context of your course about foundational concepts of computer science, t
 [網絡安全, الأمن السيبراني, Onlinesicherheit, साइबर सुरक्षा, sicurezza informatica, 사이버 보안, keselamatan siber, Cybersecurity, د سایبرسنیت, кибер-безопасности, shabakada internetka, சைபர்], an ninh mạng, ukuphepha kwe-cyber]   
 [*Trad Chinese, Arabic, German, Hindi, Italian, Korean, Malay, Norwegian, Pashto, Russian, Somali, Tamil, Vietnamese, and Zulu*]  
 ### 'Cybersecurity' - What is it?  
-Cybersecurity is associated with our global connectivity.  
+Cybersecurity is associated with our [global connectivity](https://github.com/mccright/FCCSCybersecurityInput/wiki/Characterized-by-Connectivity).  
 *Cybersecurity* aids in the  
 *safe-enough* use of internet-connected systems,  
 including people, processes, hardware, software and data,  
@@ -18,7 +18,7 @@ Traditional quality assurance practices generally do not address many relevant h
 remaining *resilient* under attack, and  
 maintaining processes that deliver desired capabilities, as well as  
 *effectively communicating* current posture to all those who need to know.  
-This is *different than "security technology"* (like a firewall, or antivirus, or some crypto protocol). A *security feature* can be one way to tackle a given cybersecurity risk in technology & operations, but *security technology is materially insufficient* in our interconnected world.  
+This is *different than "security technology"* (like a firewall, or antivirus, or some crypto protocol). A *security feature* can be one way to tackle a given cybersecurity risk in technology & operations, but *security technology is materially insufficient* in our [interconnected world](https://github.com/mccright/FCCSCybersecurityInput/wiki/Characterized-by-Connectivity).  
 Security is one of the *qualities* of our technology-enabled world today -- one of many essential qualities.  
 Attackers attack.  
 All facets of every system are candidates for attack -- with special attention to weaknesses.  
