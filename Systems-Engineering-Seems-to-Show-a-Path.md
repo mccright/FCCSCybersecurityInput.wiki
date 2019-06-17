@@ -10,6 +10,7 @@ What might that kind of systems engineering look like?
 
 **Structural Design Principles for Cyber Resiliency** [page 22]  
 * Limit the need for trust   
+  * Don't trust input ('*all input is evil*')  
 * Control visibility and use  
 * Contain and exclude behaviors  
 * Layer and partition defenses  
