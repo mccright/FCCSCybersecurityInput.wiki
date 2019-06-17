@@ -16,8 +16,8 @@
  * NIST Framework for Improving Critical Infrastructure Security: [https://www.nist.gov/publications/framework-improving-critical-infrastructure-cybersecurity-version-11](https://www.nist.gov/publications/framework-improving-critical-infrastructure-cybersecurity-version-11)  
  (employs NIST SP 800-53 rev. 4: 1,683 specific Controls organized into 257 Control Sections, rolled up into 17 Control Families)  
  * Financial Services Sector "Cybersecurity Profile:" [https://www.fsscc.org/Financial-Sector-Cybersecurity-Profile](https://www.fsscc.org/Financial-Sector-Cybersecurity-Profile) 280 "diagnostic statements"  
- * OASIS  
-  
+ * "Mitigating the Risk of Software Vulnerabilities by Adopting a Secure Software Development Framework (SSDF)." By Donna Dodson, Murugiah Souppaya, and Karen Scarfone, NIST, 06-11-2019 [https://csrc.nist.gov/CSRC/media/Publications/white-paper/2019/06/07/mitigating-risk-of-software-vulnerabilities-with-ssdf/draft/documents/ssdf-for-mitigating-risk-of-software-vulns-draft.pdf](https://csrc.nist.gov/CSRC/media/Publications/white-paper/2019/06/07/mitigating-risk-of-software-vulnerabilities-with-ssdf/draft/documents/ssdf-for-mitigating-risk-of-software-vulns-draft.pdf)
+    
 
 EXAMPLE - NIST 800-53 Control Families:
 -------------------------------------
@@ -71,3 +71,5 @@ OWASP Cheat Sheet Collection: [https://github.com/OWASP/CheatSheetSeries/blob/ma
 "Threat Modeling Cheat Sheet (OWASP)" [https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/Threat_Modeling_Cheat_Sheet.md](https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/Threat_Modeling_Cheat_Sheet.md)  
 Mitre Att&ck threat list https://mitre.github.io/attack-navigator/enterprise/.  ATT&CK is a catalog of techniques and tactics that describe post-compromise adversary behavior on typical enterprise IT environments. The core use cases involve using the catalog to analyze, triage, compare, describe, relate, and share post-compromise adversary behavior.  See the descriptions of all 244 Attack Techniques at: https://attack.mitre.org/techniques/enterprise/; and the 13 more that are specific to mobile environments at: [https://attack.mitre.org/tactics/mobile/](https://attack.mitre.org/tactics/mobile/).  
 For a Q1 2019 Thread Overview using the MITRE ATT&CK framework, see: [https://www.rapid7.com/research/report/2019-q1-threat-report/#MITRE-ATTCK-Framework](https://www.rapid7.com/research/report/2019-q1-threat-report/#MITRE-ATTCK-Framework)  
+"NIST Special Publication 800-181 - National Initiative for Cybersecurity Education (NICE) Cybersecurity Workforce Framework."  By William Newhouse, Stephanie Keith, Benjamin Scribner, and Greg Witte. NIST, 2017.  This publication describes the National Initiative for Cybersecurity Education (NICE) Cybersecurity Workforce Framework (NICE Framework), a reference structure that describes the interdisciplinary nature of the cybersecurity work. It serves as a fundamental reference resource for describing and sharing information about cybersecurity work and the knowledge, skills, and abilities (KSAs) needed to complete tasks that can strengthen the cybersecurity posture of an organization.  
+[https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-181.pdf](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-181.pdf)  
