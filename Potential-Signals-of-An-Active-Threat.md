@@ -1,4 +1,4 @@
-## What Are Some Event You Can Analyze?
+## What Are Some Events You Can Analyze?
 --------------------------------------
  * Account Authenticated To Critical Asset: A new user authenticates to a restricted asset.  
  * Account Authenticated To Critical Asset From New Source: A permitted user authenticates to a restricted asset from a new source asset.  
