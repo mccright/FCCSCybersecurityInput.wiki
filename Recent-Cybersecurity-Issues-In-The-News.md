@@ -11,14 +11,13 @@
   
  * A little over a week ago 70,000 routes associated with some of Europe's largest networks in Switzerland, Holland, and France were redirected through China for two hours (*an eternity*).  Oracle reported that "A Swiss data center colocation company [BGP] leaked over 70,000 routes to China Telecom in Frankfurt, Germany. China Telecom then announced these routes on to the global internet redirecting large amounts of internet traffic destined for some of the largest European mobile networks through China Telecom’s network."  The same ISP was accused last year of "[hijacking the vital internet backbone of western countries.](https://www.zdnet.com/article/china-has-been-hijacking-the-vital-internet-backbone-of-western-countries/)"  [https://blogs.oracle.com/internetintelligence/large-european-routing-leak-sends-traffic-through-china-telecom](https://blogs.oracle.com/internetintelligence/large-european-routing-leak-sends-traffic-through-china-telecom).  
 
+ * More than 6 weeks ago a ransomware cyberattack hobbled Baltimore’s computer network, city officials still say they can’t predict when its operations will be 100% up and running...  As of last Wednesday, 70 percent of city employee email accounts were active again and by the end of the week they hoped to be up to 95%.  Some city billing systems, however, remained non-functional.  City response/recovery costs were up to $18M.
+ [https://wtop.com/baltimore/2019/05/8-days-after-cyberattack-baltimores-network-still-hobbled/](https://wtop.com/baltimore/2019/05/8-days-after-cyberattack-baltimores-network-still-hobbled/) and [https://baltimore.cbslocal.com/2019/06/12/baltimore-ransomware-attack-inches-closer-to-normal/](https://baltimore.cbslocal.com/2019/06/12/baltimore-ransomware-attack-inches-closer-to-normal/)  
+
  * Last month Microsoft released security updates for some out-of-support systems to fix a bug that could be weaponized as a worm if exploited.
  [https://www.darkreading.com/endpoint/microsoft-patches-wormable-vuln-in-windows-7-2003-xp-server-2008/d/d-id/1334709](https://www.darkreading.com/endpoint/microsoft-patches-wormable-vuln-in-windows-7-2003-xp-server-2008/d/d-id/1334709)
  This is a critical **unauthenticated, remote code execution** flaw in Remote Desktop Services (RDS, also known as Terminal Services) which affects some older versions of Windows
  This type of vulnerability supports malware propagating across vulnerable machines -- 'worm' behavior.  
-
- * Last month, more than a week after a ransomware cyberattack hobbled Baltimore’s computer network, city officials were still saying they can’t predict when its operations will be up and running...  Some of their operations remain unavailable.
- [https://wtop.com/baltimore/2019/05/8-days-after-cyberattack-baltimores-network-still-hobbled/](https://wtop.com/baltimore/2019/05/8-days-after-cyberattack-baltimores-network-still-hobbled/)
-Their email was out for weeks.  They still cannot fully support financial or property transactions.   
 
  * Last month, the more than 1.5 billion WhatsApp users learned that the application's end-to-end encryption failed to stop attacks against its audio call features that **allowed attackers to install malware & conduct surveillance on exploited users -- even when they did not even answer the attacker's call**.
  [https://www.wired.co.uk/article/whats-app-hacked](https://www.wired.co.uk/article/whats-app-hacked)  
