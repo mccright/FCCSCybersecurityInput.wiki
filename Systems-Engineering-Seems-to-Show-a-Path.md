@@ -80,6 +80,14 @@ END QUOTE:
 From: ISO 27000 Overview & Vocabulary 5th ed. 2018-02., page 11.  
 [https://standards.iso.org/ittf/PubliclyAvailableStandards/c073906_ISO_IEC_27000_2018_E.zip](https://standards.iso.org/ittf/PubliclyAvailableStandards/c073906_ISO_IEC_27000_2018_E.zip)  
 
+## And a now-ancient Common Criteria  
+"Introduction and general model - Common Criteria." Version 3.1, Rev 4 (93 pages, Sept 2012)  
+[https://www.commoncriteriaportal.org/files/ccfiles/CCPART1V3.1R4.pdf](https://www.commoncriteriaportal.org/files/ccfiles/CCPART1V3.1R4.pdf)  
+"Common Criteria Part 2: Security functional requirements" Version 3.1, Rev 2. (324 pages, 2007)  
+[https://www.commoncriteriaportal.org/files/ccfiles/CCPART2V3.1R2.pdf](https://www.commoncriteriaportal.org/files/ccfiles/CCPART2V3.1R2.pdf)  
+"Common Criteria Part 3: Security assurance components" Version 3.1, Rev 4 (233 pages, Sept 2012)  
+[https://www.commoncriteriaportal.org/files/ccfiles/ccpart3v3.1r4.pdf](https://www.commoncriteriaportal.org/files/ccfiles/ccpart3v3.1r4.pdf)  
+
 ## None of us are likely to be in the 'risk elimination' business.  
 That is not an economic goal.  
 Instead, we implement processes to identify risks and processes/tools to modify risks.  
