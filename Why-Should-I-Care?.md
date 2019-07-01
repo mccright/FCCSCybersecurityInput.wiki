@@ -32,5 +32,10 @@ Risk Continuum Example:
 
 LEARNER Resources: 
 -----------------  
-Mitre Att&ck threat list: [https://mitre-attack.github.io/attack-navigator/enterprise/](https://mitre-attack.github.io/attack-navigator/enterprise/)  
-Common Attack Pattern Enumeration and Classification (CAPEC™) Taxonomy [http://capec.mitre.org/data/](http://capec.mitre.org/data/)  
+Excellent historical piece that helps provide some context for thinking about what is happening in the cybersecurity realm today.  
+"*The Worm That Nearly Ate the Internet.*"
+[https://www.nytimes.com/2019/06/29/opinion/sunday/conficker-worm-ukraine.html](https://www.nytimes.com/2019/06/29/opinion/sunday/conficker-worm-ukraine.html)
+By Mark Bowden, June 29, 2019  
+  
+*Mitre Att&ck* threat list: [https://mitre-attack.github.io/attack-navigator/enterprise/](https://mitre-attack.github.io/attack-navigator/enterprise/)  
+*Common Attack Pattern Enumeration and Classification* (CAPEC™) Taxonomy [http://capec.mitre.org/data/](http://capec.mitre.org/data/)  
