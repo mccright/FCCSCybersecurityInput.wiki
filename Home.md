@@ -45,29 +45,29 @@ Effective [cybersecurity](https://intelligence.weforum.org/topics/a1Gb00000015Lb
 
 ## Material Index: [FCCS Cybersecurity Resources](https://github.com/mccright/FCCSCybersecurityInput/wiki/FCCS-Cybersecurity-Resources)  
 
-## Note of Security  
+## Note about Security  
 
 In your teaching about information and application security, & cybersecurity, it is sometimes useful to be relatively explicit about the context of any given usage of the term "security."  
 
 Here are some various ways to think about the concept of "security" (not an exhaustive list):  
 
-1. Safety, or a given means and/or source of security (problem with circularity here).
-1. Safety, or a guarantee or security (problem with circularity here).
-1. Safety, or safety and/or security of the interests of a given organization, individual, thing etc. security (problem with circularity here).
-1. To be safe, or to provide for one's own safety via rescue, deliverance, or escape from a threat or harm.
-1. Stability, or the absence of change or movement, sometimes expressed as a condition of being firmly fixed.
-1. Wholeness, or a condition of an organization's, individual's, or thing's entirety being well bound and/or firmly fixed.
-1. Protection/defence, or a given means of protection and/or defence.
-1. Preservation from injury.
-1. Preservation from destruction.
-1. Care about preservation from injury or destruction.
-1. Vigilance in the form of monitoring, watching, guarding, or otherwise observing a target environment.
-1. Rescue or deliverance from threat and/or harm.
-1. Escape from threat and/or harm.
-1. Belief, or an absence of doubt and confidense in a state of security (problem with circularity here).
-1. Expectation, or a confidence, hope, and/or trust in a given state of security (problem with circularity here).
-1. Pleasure, or the freedom from trouble, care, and/or sorrow about a given state of security (problem with circularity here).
-1. Assertion, or a pledge about a given state of security (problem with circularity here).
-1. Guarantee, or a promise by a bondsman or other guarantor to retain a given state of security (problem with circularity here).
-1. Obligation, or a requirement granting a given state of legal security (problem with circularity here).
-1. Management of assets (often money), or a pledge, promise, and/or requirement to maintain a stated level of solvency (often incorporated into security discussions at financial services organizations).
+1. *Safety*, or a given means and/or source of security (problem with circularity here).
+1. *Safety*, or a guarantee or security (problem with circularity here).
+1. *Safety*, or safety and/or security of the interests of a given organization, individual, thing etc. security (problem with circularity here).
+1. *To be safe*, or to provide for one's own safety via rescue, deliverance, or escape from a threat or harm.
+1. *Stability*, or the absence of change or movement, sometimes expressed as a condition of being firmly fixed.
+1. *Wholeness*, or a condition of an organization's, individual's, or thing's entirety being well bound and/or firmly fixed.
+1. *Protection/defense*, or a given means of protection and/or defense.
+1. *Preservation* from injury.
+1. *Preservation* from destruction.
+1. *Care* about preservation from injury or destruction.
+1. *Vigilance* in the form of monitoring, watching, guarding, or otherwise observing a target environment.
+1. *Rescue* or deliverance from threat and/or harm.
+1. *Escape* from threat and/or harm.
+1. *Belief*, or an absence of doubt and confidense in a state of security (problem with circularity here).
+1. *Expectation*, or a confidence, hope, and/or trust in a given state of security (problem with circularity here).
+1. *Pleasure*, or the freedom from trouble, care, and/or sorrow about a given state of security (problem with circularity here).
+1. *Assertion*, or a pledge about a given state of security (problem with circularity here).
+1. *Guarantee*, or a promise by a bondsman or other guarantor to retain a given state of security (problem with circularity here).
+1. *Obligation*, or a requirement granting a given state of legal security (problem with circularity here).
+1. *Management of assets* (often money), or a pledge, promise, and/or requirement to maintain a stated level of solvency (often incorporated into security discussions at financial services organizations).
