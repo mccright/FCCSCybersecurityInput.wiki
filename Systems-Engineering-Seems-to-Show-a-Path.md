@@ -172,3 +172,4 @@ Volume 2 addresses cyber resiliency considerations for two important, yet distin
 Organizations conducting new development of IT component products, systems, and services; and  
 Organizations with legacy systems (installed base) currently carrying out day-to-day missions and business functions.  
 [https://csrc.nist.gov/publications/detail/sp/800-160/vol-2/draft](https://csrc.nist.gov/publications/detail/sp/800-160/vol-2/draft)  
+"**SEEDLabs Hands-on Labs for Security Education.**" Roughly 30 labs that cover a wide range of topics in computer and information security, including software security, network security, web security, operating system security and mobile app security.  [Used by educators across the globe](http://www.cis.syr.edu/~wedu/seed/seed_adoption.html).  [https://seedsecuritylabs.org/index.html](https://seedsecuritylabs.org/index.html)  
