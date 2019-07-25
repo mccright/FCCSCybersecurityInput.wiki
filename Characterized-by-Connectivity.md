@@ -25,6 +25,7 @@
 * Weak passwords  
 * [*Default*] configurations *assuming trust*
 * Weak interface defenses  
+* Constructed using vulnerable/exploitable components  
 * Vulnerability disclosure policies and processes  
 * Software/firmware update capabilities  
 * Reset processes  
