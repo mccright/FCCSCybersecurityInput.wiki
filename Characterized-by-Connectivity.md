@@ -31,6 +31,7 @@
 * Data leakage  
 * ...much more  
 
+**LEARNER RESOURCES:**  
 *What is out there? - Shodan, search engine for Internet-connected devices [https://www.shodan.io/](https://www.shodan.io/), [https://www.shodan.io/explore](https://www.shodan.io/explore) and [Search for vulnerable Cisco router software](https://www.shodan.io/search?query=Cisco+IOS+Software%2C+IOS-XE+Software)  
 *Default Usernames, Passwords and IP Addresses for Surveillance Cameras.* 
 [https://www.a1securitycameras.com/technical-support/default-username-passwords-ip-addresses-for-surveillance-cameras/](https://www.a1securitycameras.com/technical-support/default-username-passwords-ip-addresses-for-surveillance-cameras/)  
@@ -40,3 +41,5 @@
 [https://ipvm.com/reports/ip-cameras-default-passwords-directory](https://ipvm.com/reports/ip-cameras-default-passwords-directory)  
 *Script to check IoT devices for default passwords.* 
 [https://information.rapid7.com/iotseeker.html](https://information.rapid7.com/iotseeker.html)  
+*Why should I care about all this IoT risk chatter?* 
+"Understanding the Mirai Botnet." Proceedings of the 26th USENIX Security Symposium. [https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-antonakakis.pdf](https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-antonakakis.pdf)  
