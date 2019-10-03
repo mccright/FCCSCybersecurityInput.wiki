@@ -34,3 +34,12 @@ There is an excellent history of this topic at:
 "Wild Patterns: Ten Years After the Rise of Adversarial Machine Learning."  
 [https://pralab.diee.unica.it/sites/default/files/biggio18-pr.pdf](https://pralab.diee.unica.it/sites/default/files/biggio18-pr.pdf)  
 By Battista Biggio & Fabio Rolia
+
+Also see:
+"Guidelines for Responsible and Human-Centered Use of Explainable Machine Learning."  
+By Patrick Hall, Washington, DC. (patrick.hall@h2o.ai), June 11, 2019  
+[https://arxiv.org/pdf/1906.03533.pdf](https://arxiv.org/pdf/1906.03533.pdf)  
+
+"Proposals for model vulnerability and security. Apply fair and private models, white-hat and forensic model debugging, and common sense to protect machine learning models from malicious actors."  
+By Patrick Hall, March 20, 2019  
+[https://www.oreilly.com/ideas/proposals-for-model-vulnerability-and-security](https://www.oreilly.com/ideas/proposals-for-model-vulnerability-and-security)  
