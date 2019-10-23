@@ -60,13 +60,15 @@ Here are some various ways to think about the concept of "security" (not an exha
 1. *Stability*, or the absence of change or movement, sometimes expressed as a condition of being firmly fixed.
 1. *Wholeness*, or a condition of an organization's, individual's, or thing's entirety being well bound and/or firmly fixed.
 1. *Protection/defense*, or a given means of protection and/or defense.
+1. *Resistance* to compromise or ill effects in the presence of attack.
+1. *Resilience* in the presence of attack.
 1. *Preservation* from injury.
 1. *Preservation* from destruction.
 1. *Care* about preservation from injury or destruction.
 1. *Vigilance* in the form of monitoring, watching, guarding, or otherwise observing a target environment.
 1. *Rescue* or deliverance from threat and/or harm.
 1. *Escape* from threat and/or harm.
-1. *Belief*, or an absence of doubt and confidense in a state of security (problem with circularity here).
+1. *Belief*, or an absence of doubt and confidence in a state of security (problem with circularity here).
 1. *Expectation*, or a confidence, hope, and/or trust in a given state of security (problem with circularity here).
 1. *Pleasure*, or the freedom from trouble, care, and/or sorrow about a given state of security (problem with circularity here).
 1. *Assertion*, or a pledge about a given state of security (problem with circularity here).
