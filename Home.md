@@ -3,7 +3,7 @@ In the context of your course about foundational concepts of computer science, t
 For example: [網絡安全, الأمن السيبراني, Onlinesicherheit, साइबर सुरक्षा, sicurezza informatica, 사이버 보안, keselamatan siber, Cybersecurity, د سایبرسنیت, кибер-безопасности, shabakada internetka, சைபர்], an ninh mạng, ukuphepha kwe-cyber]   
 [*Trad Chinese, Arabic, German, Hindi, Italian, Korean, Malay, Norwegian, Pashto, Russian, Somali, Tamil, Vietnamese, and Zulu*]  
 ### 'Cybersecurity' - What is it?  
-#### [A '_state_,' '_quality_' or '_condition_']  
+#### [A '_state_,' '_quality_,' or '_condition_']  
 Cybersecurity is associated with our [global connectivity](https://github.com/mccright/FCCSCybersecurityInput/wiki/Characterized-by-Connectivity).  
 *Cybersecurity* aids in the  
 *safe-enough* use of internet-connected systems,  
@@ -14,7 +14,7 @@ Cybersecurity is a *quality* that resists negative outcomes associated with acti
 Traditional quality assurance practices generally do not address many relevant hostile behaviors.  
 
 ### 'Cybersecurity' - What is it?  
-#### [A '_process_' or '_a way of engineering and managing_']  
+#### [A '_process_,' '_a way of engineering and managing_,' or a '_culture_']  
 *Cybersecurity* is about *managing* software, hardware, and operations vulnerabilities,  
 *resisting*, *detecting* & *responding* to attacks,  
 remaining *resilient* under attack, and  
