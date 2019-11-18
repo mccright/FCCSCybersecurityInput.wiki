@@ -5,6 +5,7 @@ For example: [網絡安全, الأمن السيبراني, Onlinesicherheit, स
 ### 'Cybersecurity' - What is it?  
 #### [A '_state_,' '_quality_,' or '_condition_']  
 Cybersecurity is associated with our [global connectivity](https://github.com/mccright/FCCSCybersecurityInput/wiki/Characterized-by-Connectivity).  
+[..._that does not negate the fact that it extends to the hyper-local as well.  Physical security is a foundational component of cybersecurity defenses_.]  
 *Cybersecurity* aids in the  
 *safe-enough* use of internet-connected systems,  
 including people, processes, hardware, software and data,  
@@ -25,7 +26,8 @@ Security is one of the *qualities* of our technology-enabled world today -- one 
 Attackers attack.  
 All facets of every system are candidates for attack -- with special attention to weaknesses.  
 Cybersecurity qualities resist active and passive attackers.  
-  
+
+### 'Cybersecurity' - What is it **_to you_**?  
 
 Use these resources to frame a quick discussion about the breadth of this topic: [https://intelligence.weforum.org/topics/a1Gb00000015LbsEAE?tab=publications](https://intelligence.weforum.org/topics/a1Gb00000015LbsEAE?tab=publications), 
  [https://en.wikipedia.org/wiki/Computer_security](https://en.wikipedia.org/wiki/Computer_security) and [https://en.wikipedia.org/wiki/Category:Computer_security](https://en.wikipedia.org/wiki/Category:Computer_security).  Or use then to help frame your thinking and teaching about this complex topic.  
