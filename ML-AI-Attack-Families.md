@@ -22,6 +22,8 @@ IBM published a suite of ML & classifier attacks and defensive methods, and some
 * Classifier Attacks: [https://adversarial-robustness-toolbox.readthedocs.io/en/latest/modules/classifiers.html#](https://adversarial-robustness-toolbox.readthedocs.io/en/latest/modules/classifiers.html#)   
 * Defenses: [https://adversarial-robustness-toolbox.readthedocs.io/en/latest/modules/defences.html](https://adversarial-robustness-toolbox.readthedocs.io/en/latest/modules/defences.html)  
 * Detection: [https://adversarial-robustness-toolbox.readthedocs.io/en/latest/modules/detection.html](https://adversarial-robustness-toolbox.readthedocs.io/en/latest/modules/detection.html)  
+  
+We can deduce that the field is getting normalized as NIST has recently published a "A Taxonomy and Terminology of Adversarial Machine Learning -- NISTIR 8269"  [https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.8269-draft.pdf](https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.8269-draft.pdf)  
 
 The links to supporting resources throughout these materials.  
 
@@ -43,3 +45,9 @@ By Patrick Hall, Washington, DC. (patrick.hall@h2o.ai), June 11, 2019
 "Proposals for model vulnerability and security. Apply fair and private models, white-hat and forensic model debugging, and common sense to protect machine learning models from malicious actors."  
 By Patrick Hall, March 20, 2019  
 [https://www.oreilly.com/ideas/proposals-for-model-vulnerability-and-security](https://www.oreilly.com/ideas/proposals-for-model-vulnerability-and-security)  
+
+"A Taxonomy and Terminology of Adversarial Machine Learning: NIST Releases Draft NISTIR 8269 for Comment."  
+October 30, 2019  
+[https://csrc.nist.gov/publications/detail/nistir/8269/draft](https://csrc.nist.gov/publications/detail/nistir/8269/draft)  
+[https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.8269-draft.pdf](https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.8269-draft.pdf)  
+[https://doi.org/10.6028/NIST.IR.8269-draft](https://doi.org/10.6028/NIST.IR.8269-draft)  
