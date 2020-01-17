@@ -20,10 +20,11 @@
 * Massively shared '*cloud*' infrastructure  
 * ...much, much more
 
-## Key cybersecurity issues for many of these endpoints today:
+## Key cybersecurity issues for many of these endpoints today:  
 * Default passwords  
 * Weak passwords  
-* [*Default*] configurations *assuming trust*
+* [*Default*] configurations *assuming trust*  
+* Resistance to misuse is weak or absent  
 * Weak interface defenses  
 * Constructed using vulnerable/exploitable components  
 * Vulnerability disclosure policies and processes  
