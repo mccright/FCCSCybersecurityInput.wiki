@@ -37,4 +37,7 @@
  * New Mobile Device: A user accesses the network from a new mobile device.  
  * Password Set To Never Expire: A password of an account has been set to never expire.  
  * Protocol Poison: Misuse of a network protocol is detected  
-FROM: Rapid7 [https://www.rapid7.com/globalassets/_images/research-images/threat-report/2019-q1/rapid7-threat-report-appendix-b.pdf](https://www.rapid7.com/globalassets/_images/research-images/threat-report/2019-q1/rapid7-threat-report-appendix-b.pdf)
+ * Volume change in the pattern of any given data communications flow relative to 'historical' flows  
+ * Change in the data 'payload' characteristics of any given data communications flow relative to 'historical' flows  
+ * ...and many, many more  
+Most of these bullets are FROM: Rapid7 [https://www.rapid7.com/globalassets/_images/research-images/threat-report/2019-q1/rapid7-threat-report-appendix-b.pdf](https://www.rapid7.com/globalassets/_images/research-images/threat-report/2019-q1/rapid7-threat-report-appendix-b.pdf)
