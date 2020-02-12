@@ -36,12 +36,12 @@ The Federal Bureau of Investigation (FBI) Internet Crime Complaint Center (IC3) 
 
 In 2019, IC3 received a total of 467,361 complaints with reported losses exceeding $3.5 billion. The most prevalent crime types reported were Phishing/Vishing/Smishing/Pharming, Non-Payment/Non-Delivery, Extortion, and Personal Data Breach.
 The top three crime types with the highest reported losses were business email compromise (BEC), Confidence/Romance Fraud, and Spoofing.  
-Year | Complaints | Losses  
-2015 | 288,012 | $1.1 Billion*  
-2016 | 298,728 | $1.5 Billion*  
-2017 | 301,580 | $1.4 Billion*  
-2018 | 351,937 | $2.7 Billion*  
-2019 | 467,361 | $3.5 Billion*  
+Year  | Complaints | Losses  
+2015 | 288,012     | $1.1 Billion*  
+2016 | 298,728     | $1.5 Billion*  
+2017 | 301,580     | $1.4 Billion*  
+2018 | 351,937     | $2.7 Billion*  
+2019 | 467,361     | $3.5 Billion*  
 * Rounded to the nearest million.  
 
 
