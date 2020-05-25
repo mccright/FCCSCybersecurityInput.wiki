@@ -7,6 +7,10 @@
   * That complexity and interdependency results in more attack surface.  
     * That increasing attack surface provides adversaries expanding opportunities to exploit vulnerabilities.  
     * Common design & implementation practices continue to produce weaknesses and deficiencies in the components of the underlying systems that we build and deploy.  
+* *We are losing control*  
+  * Consider: "*Who controls the technology you use?*" and "*who controls the technology that controls your data?*" 
+[https://github.com/mccright/rand-notes/blob/master/There-Is-No-Cloud.md](https://github.com/mccright/rand-notes/blob/master/There-Is-No-Cloud.md)  
+
 * *Vulnerabilities are all too common*  
   * Example: US-CERT Weekly Vulnerability Summaries [https://www.us-cert.gov/ncas/bulletins](https://www.us-cert.gov/ncas/bulletins) and their other data feeds [https://cve.mitre.org/cve/data_feeds.html](https://cve.mitre.org/cve/data_feeds.html)  
   * Example: "Microsoft warns of time-travelling equation exploit – are you safe?" 10 Jun 2019 Arbitrary code execution via EQNEDT32.EXE [https://nakedsecurity.sophos.com/2019/06/10/microsoft-warns-of-time-travelling-equation-exploit-are-you-safe/](https://nakedsecurity.sophos.com/2019/06/10/microsoft-warns-of-time-travelling-equation-exploit-are-you-safe/) and [CVE-2017-11882](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-11882)  
