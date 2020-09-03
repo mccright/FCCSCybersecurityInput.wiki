@@ -166,12 +166,12 @@ Also from the same paper/same page, a table of key security metric concepts:
 "**NIST SP 800-160 Vol. 1.**" *Systems Security Engineering: Considerations for a Multidisciplinary Approach in the Engineering of Trustworthy Secure Systems.*  Date Originally Published: November 2016 (Last updated 3/21/2018) 
 By Ron Ross (NIST), Michael McEvilley (MITRE), Janet Oren (Legg Mason)  
 Volume 1 addresses the engineering-driven perspective and actions necessary to develop more defensible and survivable systems, inclusive of the machine, physical, and human components that compose the systems and the capabilities and services delivered by those systems.  [https://csrc.nist.gov/publications/detail/sp/800-160/vol-1/final](https://csrc.nist.gov/publications/detail/sp/800-160/vol-1/final)  
-"**NIST SP 800-160 Vol. 2 (DRAFT).**" *Systems Security Engineering: Cyber Resiliency Considerations for the Engineering of Trustworthy Secure Systems.*  Date Published: March 2018  
+"**NIST SP 800-160 Vol. 2.**" *Systems Security Engineering: Cyber Resiliency Considerations for the Engineering of Trustworthy Secure Systems.*  Date Published: November 2019  
 By Ron Ross (NIST), Richard Graubart (MITRE), Deborah Bodeau (MITRE), Rosalie McQuaid (MITRE)  
 Volume 2 addresses cyber resiliency considerations for two important, yet distinct communities of interest:  
 Organizations conducting new development of IT component products, systems, and services; and  
 Organizations with legacy systems (installed base) currently carrying out day-to-day missions and business functions.  
-[https://csrc.nist.gov/publications/detail/sp/800-160/vol-2/draft](https://csrc.nist.gov/publications/detail/sp/800-160/vol-2/draft)  
+[https://csrc.nist.gov/publications/detail/sp/800-160/vol-2/final](https://csrc.nist.gov/publications/detail/sp/800-160/vol-2/final)  
 "**SEEDLabs Hands-on Labs for Security Education.**" Roughly 30 labs that cover a wide range of topics in computer and information security, including software security, network security, web security, operating system security and mobile app security.  [Used by educators across the globe](http://www.cis.syr.edu/~wedu/seed/seed_adoption.html).  [https://seedsecuritylabs.org/index.html](https://seedsecuritylabs.org/index.html)  
 **Self-Review Questionnaire: Security and Privacy** by the W3C Technical Architecture Group [https://w3ctag.github.io/security-questionnaire/](https://w3ctag.github.io/security-questionnaire/)  
 **Some of the Engineering Principles in English and Latin** for fun and reuse [https://github.com/mccright/rand-notes/blob/master/En-n-Latin-Principles-for-Cyber-Resiliency.md](https://github.com/mccright/rand-notes/blob/master/En-n-Latin-Principles-for-Cyber-Resiliency.md)  
