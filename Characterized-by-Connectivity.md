@@ -21,8 +21,10 @@
 * ...much, much more
 
 ## Key cybersecurity issues for many of these endpoints today:  
+* Increasing complexity (often masked by 'simple' administrative interfaces)  
 * Default passwords  
 * Weak passwords  
+* Weak encryption  
 * [*Default*] configurations *assuming trust*  
 * Resistance to misuse is weak or absent  
 * Weak interface defenses  
