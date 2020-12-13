@@ -2,6 +2,16 @@
 [They represent a diverse universe of hardware, software, and operations - and assumptions about what is *good-enough* - that may or may not align with your needs]  
 * Mobile devices  
 * PCs and servers  
+* Cloud-hosted:  
+  - Virtual machines  
+  - Application server services  
+  - *Function execution* services  
+  - *Firewalls*  
+  - *Database* services  
+  - *Storage* (of many types)  
+  - *Secret stores* (*vaults* of many types and capabilities)  
+  - Commercial SaaS services  
+  - ...and much, much more  
 * TVs  
 * Cameras 
 * Thermostats  
