@@ -43,6 +43,7 @@
 * Software/firmware update capabilities  
 * Reset processes  
 * Data leakage  
+* Ability to review / audit implementation, configuration, and operational details  
 * ...much more  
 
 **LEARNER RESOURCES:**  
