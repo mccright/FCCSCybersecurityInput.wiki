@@ -57,12 +57,12 @@ The top three crime types with the highest reported losses were business email c
 * Data breaches exposed 36 billion records in the first half of 2020. ("worst year on record") [https://pages.riskbasedsecurity.com/hubfs/Reports/2020/2020%20Q3%20Data%20Breach%20QuickView%20Report.pdf](https://pages.riskbasedsecurity.com/hubfs/Reports/2020/2020%20Q3%20Data%20Breach%20QuickView%20Report.pdf)  
 * 86% of breaches were financially motivated and 10% were motivated by espionage. [https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)  
 * 70% of breaches perpetrated by external actors Verizon Data Breach Investigations Report, DBIR. [https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)  
- * 55% of breaches were associated with organized criminal group's initiatives [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)  
- * 72% of breaches involved large business victims [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)   
- * Web applications were involved in 43% of breaches [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)   
- * 45% of breaches featured hacking [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)   
- * 17% involved malware [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)  
- * 22% involved phishing [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)  
+  * 55% of breaches were associated with organized criminal group's initiatives [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)  
+  * 72% of breaches involved large business victims [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)   
+  * Web applications were involved in 43% of breaches [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)   
+  * 45% of breaches featured hacking [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)   
+  * 17% involved malware [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)  
+  * 22% involved phishing [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)  
 
 
 
