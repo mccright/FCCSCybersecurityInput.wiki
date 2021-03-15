@@ -40,13 +40,30 @@ The Federal Bureau of Investigation (FBI) Internet Crime Complaint Center (IC3) 
 
 In 2019, IC3 received a total of 467,361 complaints with reported losses exceeding $3.5 billion. The most prevalent crime types reported were Phishing/Vishing/Smishing/Pharming, Non-Payment/Non-Delivery, Extortion, and Personal Data Breach.
 The top three crime types with the highest reported losses were business email compromise (BEC), Confidence/Romance Fraud, and Spoofing.  
-Year  | Complaints | Losses  
-2015 | 288,012     | $1.1 Billion*  
-2016 | 298,728     | $1.5 Billion*  
-2017 | 301,580     | $1.4 Billion*  
-2018 | 351,937     | $2.7 Billion*  
-2019 | 467,361     | $3.5 Billion*  
+|  Year  | Complaints | Losses          |
+|:------:|:----------:|:---------------:|
+|  2015  | 288,012    |  $1.1 Billion*  |
+|  2016  | 298,728    |  $1.5 Billion*  |
+|  2017  | 301,580    |  $1.4 Billion*  |
+|  2018  | 351,937    |  $2.7 Billion*  |
+|  2019  | 467,361    |  $3.5 Billion*  |
 * Rounded to the nearest million.  
+
+
+### 2020 Numbers 
+-----------------
+* 95% of cybersecurity breaches involve human error [https://www.cybintsolutions.com/cyber-security-facts-stats/](https://www.cybintsolutions.com/cyber-security-facts-stats/)  
+* 68% of business leaders feel their cybersecurity risks are increasing [https://www.accenture.com/_acnmedia/PDF-96/Accenture-2019-Cost-of-Cybercrime-Study-Final.pdf#zoom=50](https://www.accenture.com/_acnmedia/PDF-96/Accenture-2019-Cost-of-Cybercrime-Study-Final.pdf#zoom=50)  
+* Data breaches exposed 36 billion records in the first half of 2020. ("worst year on record") [https://pages.riskbasedsecurity.com/hubfs/Reports/2020/2020%20Q3%20Data%20Breach%20QuickView%20Report.pdf](https://pages.riskbasedsecurity.com/hubfs/Reports/2020/2020%20Q3%20Data%20Breach%20QuickView%20Report.pdf)  
+* 86% of breaches were financially motivated and 10% were motivated by espionage. [https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)  
+* 70% of breaches perpetrated by external actors Verizon Data Breach Investigations Report, DBIR. [https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)  
+ * 55% of breaches were associated with organized criminal group's initiatives [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)  
+ * 72% of breaches involved large business victims [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)   
+ * Web applications were involved in 43% of breaches [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)   
+ * 45% of breaches featured hacking [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)   
+ * 17% involved malware [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)  
+ * 22% involved phishing [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)  
+
 
 
 LEARNER Resources: 
