@@ -51,6 +51,13 @@ Effective [cybersecurity](https://intelligence.weforum.org/topics/a1Gb00000015Lb
 
 ## Note about Security  
 
+Greg Wilson's '[idea](https://third-bit.com/ideas/)' page reminded me of the adage about the correctness of analyses:  
+'''Physicists worry about decimal places, astronomers worry about exponents, and economists are happy if they've got the sign right.  
+'''
+Every discipline uses its own implicit and explicit [heuristics](https://en.wikipedia.org/wiki/Heuristic) to identify what is '*good enough*.'  
+I believe that information security doesn’t yet have a shared set of heuristics for determining what is '*safe enough*.'  'Information security' in the context of *corporate-America* remains an imature field and its practitioners have wildly varying backgrounds.  If we put a dozen risk analyses in front of a couple dozen information security practitioners and ask them which ones seem OK and which ones seem weak or suspect, we are relatively certain to get a wide range of responses.  In addition, the reasons underlying agreements and disagreements would likely share little to moderate consistency (on any level).   
+
+--------------------------------------
 In your teaching about information and application security, & cybersecurity, it is sometimes useful to be relatively explicit about the context of any given usage of the term "security."  
 
 Here are some various ways to think about the concept of "security" (not an exhaustive list):  
