@@ -66,6 +66,17 @@ BSIMM is a software security framework used to organize 116 activities in 12 pra
 [https://www.bsimm.com/framework.html](https://www.bsimm.com/framework.html) and [https://www.bsimm.com/content/dam/bsimm/reports/bsimm9.pdf](https://www.bsimm.com/content/dam/bsimm/reports/bsimm9.pdf)  
  
 
+EXAMPLE - World Economic Forum (WEF)  
+--------------------------------------------------
+* Global Coalition to Fight Financial Crime [https://www.weforum.org/projects/coalition-to-fight-financial-crime](https://www.weforum.org/projects/coalition-to-fight-financial-crime)  
+* Centre for Cybersecurity [https://www.weforum.org/platforms/the-centre-for-cybersecurity](https://www.weforum.org/platforms/the-centre-for-cybersecurity)  
+* International Strategy for Cybersecurity and the Global Financial System (2021-2024) [https://carnegieendowment.org/specialprojects/fincyber/about/](https://carnegieendowment.org/specialprojects/fincyber/about/) and  
+* International Strategy to Better Protect the Financial System Against Cyber Threats [https://carnegieendowment.org/2020/11/18/international-strategy-to-better-protect-financial-system-against-cyber-threats-pub-83105](https://carnegieendowment.org/2020/11/18/international-strategy-to-better-protect-financial-system-against-cyber-threats-pub-83105) and the report [https://carnegieendowment.org/files/Maurer_Nelson_FinCyber_final1.pdf](https://carnegieendowment.org/files/Maurer_Nelson_FinCyber_final1.pdf)    
+* FinCyber: Cybersecurity Strategy for the Global Financial System [https://www.weforum.org/projects/fincyber-cybersecurity-strategy-for-the-global-financial-system](https://www.weforum.org/projects/fincyber-cybersecurity-strategy-for-the-global-financial-system)  
+* Systems of Cyber Resilience: Secure and Trusted FinTech [https://www.weforum.org/reports/systems-of-cyber-resilience-secure-and-trusted-fintech](https://www.weforum.org/reports/systems-of-cyber-resilience-secure-and-trusted-fintech) and [http://www3.weforum.org/docs/WEF_Systems_Cyber_Resilience_2020.pdf](http://www3.weforum.org/docs/WEF_Systems_Cyber_Resilience_2020.pdf)  
+* Cyber Risk and Corporate Governance [https://www.weforum.org/projects/cyber-risk-leadership-and-corporate-governance](https://www.weforum.org/projects/cyber-risk-leadership-and-corporate-governance)  
+
+
 LEARNER Resources:
 -----------------  
 Software Assurance Maturity Model (SAMM) [https://owaspsamm.org/](https://owaspsamm.org/), [https://github.com/OWASP/samm](https://github.com/OWASP/samm) and [https://www.owasp.org/index.php/OWASP_SAMM_Project](https://www.owasp.org/index.php/OWASP_SAMM_Project)  
