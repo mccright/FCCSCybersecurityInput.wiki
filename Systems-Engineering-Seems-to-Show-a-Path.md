@@ -175,3 +175,18 @@ Organizations with legacy systems (installed base) currently carrying out day-to
 "**SEEDLabs Hands-on Labs for Security Education.**" Roughly 30 labs that cover a wide range of topics in computer and information security, including software security, network security, web security, operating system security and mobile app security.  [Used by educators across the globe](http://www.cis.syr.edu/~wedu/seed/seed_adoption.html).  [https://seedsecuritylabs.org/index.html](https://seedsecuritylabs.org/index.html)  
 **Self-Review Questionnaire: Security and Privacy** by the W3C Technical Architecture Group [https://w3ctag.github.io/security-questionnaire/](https://w3ctag.github.io/security-questionnaire/)  
 **Some of the Engineering Principles in English and Latin** for fun and reuse [https://github.com/mccright/rand-notes/blob/master/En-n-Latin-Principles-for-Cyber-Resiliency.md](https://github.com/mccright/rand-notes/blob/master/En-n-Latin-Principles-for-Cyber-Resiliency.md)  
+**Cybersecurity Maturity Model Certification (CMMC)** Version 1.0, 2020 January 30
+[https://www.acq.osd.mil/cmmc/docs/CMMC_Model_Main_20200203.pdf](https://www.acq.osd.mil/cmmc/docs/CMMC_Model_Main_20200203.pdf)  The CMMC model measures cybersecurity maturity with five levels.  Each of these levels, in turn, consists of a set of processes and practices which are characterized below"
+|--------|-----------------|-------------------------|
+|LEVEL   | PROCESSES       | PRACTICES               |
+|--------|-----------------|-------------------------|
+|Level 5 | Optimizing      | Advanced/Progressive    |
+|--------|-----------------|-------------------------|
+|Level 4 | Reviewed        | Proactive               | 
+|--------|-----------------|-------------------------|
+|Level 3 | Managed         | Good Cyber Hygiene      |
+|--------|-----------------|-------------------------|
+|Level 2 | Documented      | Intermediate Cyber Hygiene|
+|--------|-----------------|-------------------------|
+|Level 1 | Performed       | Basic Cyber Hygiene     |
+|--------|-----------------|-------------------------|
