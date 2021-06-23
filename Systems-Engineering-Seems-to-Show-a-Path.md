@@ -113,7 +113,7 @@ From: ISO 27000 Overview & Vocabulary 5th ed. 2018-02., page 10.
 5. The system must not omit error information from its logging  
   a. The system must not write executable code to logs.  
   b. The system must not write confidential content to any log unless verified and enforced access controls limit access to formally authorized parties.  
-6. The system must not perpmit passing non-public information in clear text across non-company networks.  
+6. The system must not permit passing non-public information in clear text across non-company networks.  
   a. The system must not store or transmit passwords or PINs in clear text.  
 7. The system must not permit unauthorized modification of application data.  
   a. The system must not permit unauthorized modification of application code.  
@@ -177,18 +177,18 @@ Organizations with legacy systems (installed base) currently carrying out day-to
 **Some of the Engineering Principles in English and Latin** for fun and reuse [https://github.com/mccright/rand-notes/blob/master/En-n-Latin-Principles-for-Cyber-Resiliency.md](https://github.com/mccright/rand-notes/blob/master/En-n-Latin-Principles-for-Cyber-Resiliency.md)  
 **Cybersecurity Maturity Model Certification (CMMC)** Version 1.0, 2020 January 30
 [https://www.acq.osd.mil/cmmc/docs/CMMC_Model_Main_20200203.pdf](https://www.acq.osd.mil/cmmc/docs/CMMC_Model_Main_20200203.pdf)  The CMMC model measures cybersecurity maturity with five levels.  Each of these levels, in turn, consists of a set of processes and practices which are characterized below"
-"""
- +--------+-----------------+---------------------------+
- |LEVEL   | PROCESSES       | PRACTICES                 |
- +--------+-----------------+---------------------------+
- |Level 5 | Optimizing      | Advanced/Progressive      |
- +--------+-----------------+---------------------------+
- |Level 4 | Reviewed        | Proactive                 |
- +--------+-----------------+---------------------------+
- |Level 3 | Managed         | Good Cyber Hygiene        |
- +--------+-----------------+---------------------------+
- |Level 2 | Documented      | Intermediate Cyber Hygiene|
- +--------+-----------------+---------------------------+
- |Level 1 | Performed       | Basic Cyber Hygiene       |
- +--------+-----------------+---------------------------+
-"""
+
+     +--------+-----------------+---------------------------+
+     |LEVEL   | PROCESSES       | PRACTICES                 |
+     +--------+-----------------+---------------------------+
+     |Level 5 | Optimizing      | Advanced/Progressive      |
+     +--------+-----------------+---------------------------+
+     |Level 4 | Reviewed        | Proactive                 |
+     +--------+-----------------+---------------------------+
+     |Level 3 | Managed         | Good Cyber Hygiene        |
+     +--------+-----------------+---------------------------+
+     |Level 2 | Documented      | Intermediate Cyber Hygiene|
+     +--------+-----------------+---------------------------+
+     |Level 1 | Performed       | Basic Cyber Hygiene       |
+     +--------+-----------------+---------------------------+
+
