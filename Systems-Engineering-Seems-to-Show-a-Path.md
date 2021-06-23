@@ -178,16 +178,17 @@ Organizations with legacy systems (installed base) currently carrying out day-to
 **Cybersecurity Maturity Model Certification (CMMC)** Version 1.0, 2020 January 30
 [https://www.acq.osd.mil/cmmc/docs/CMMC_Model_Main_20200203.pdf](https://www.acq.osd.mil/cmmc/docs/CMMC_Model_Main_20200203.pdf)  The CMMC model measures cybersecurity maturity with five levels.  Each of these levels, in turn, consists of a set of processes and practices which are characterized below"
 
-+--------+-----------------+---------------------------+
-|LEVEL   | PROCESSES       | PRACTICES                 |
-+--------+-----------------+---------------------------+
-|Level 5 | Optimizing      | Advanced/Progressive      |
-+--------+-----------------+---------------------------+
-|Level 4 | Reviewed        | Proactive                 | 
-+--------+-----------------+---------------------------+
-|Level 3 | Managed         | Good Cyber Hygiene        |
-+--------+-----------------+---------------------------+
-|Level 2 | Documented      | Intermediate Cyber Hygiene|
-+--------+-----------------+---------------------------+
-|Level 1 | Performed       | Basic Cyber Hygiene       |
-+--------+-----------------+---------------------------+
+` +--------+-----------------+---------------------------+`
+ `|LEVEL   | PROCESSES       | PRACTICES                 |`
+ `+--------+-----------------+---------------------------+`
+ `|Level 5 | Optimizing      | Advanced/Progressive      |`
+ `+--------+-----------------+---------------------------+`
+ `|Level 4 | Reviewed        | Proactive                 |`
+ `+--------+-----------------+---------------------------+`
+ `|Level 3 | Managed         | Good Cyber Hygiene        |`
+ `+--------+-----------------+---------------------------+`
+ `|Level 2 | Documented      | Intermediate Cyber Hygiene|`
+ `+--------+-----------------+---------------------------+`
+ `|Level 1 | Performed       | Basic Cyber Hygiene       |`
+ `+--------+-----------------+---------------------------+`
+
