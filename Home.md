@@ -83,6 +83,7 @@ Here are some various ways to think about the concept of "security" (not an exha
 1. *Expectation*, or a confidence, hope, and/or trust in a given state of security (problem with circularity here).
 1. *Pleasure*, or the freedom from trouble, care, and/or sorrow about a given state of security (problem with circularity here).
 1. *Assertion*, or a pledge about a given state of security (problem with circularity here).
+1. *Compliance*, with mandated security controls (problem with circularity here).
 1. *Guarantee*, or a promise by a bondsman or other guarantor to retain a given state of security (problem with circularity here).
 1. *Obligation*, or a requirement granting a given state of legal security (problem with circularity here).
 1. *Management of assets* (often money), or a pledge, promise, and/or requirement to maintain a stated level of solvency (often incorporated into security discussions at financial services organizations).
