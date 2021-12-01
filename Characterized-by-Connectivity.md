@@ -1,16 +1,19 @@
 # Network Endpoints  
 [They represent a diverse universe of hardware, software, and operations - and assumptions about what is *good-enough* - that may or may not align with your needs]  
 * Mobile devices  
+  - With special emphasis on the apps they host
 * PCs and servers  
 * Cloud-hosted:  
   - Virtual machines  
   - Application server services  
   - *Function execution* services  
-  - *Firewalls*  
-  - *Database* services  
+  - *Firewalls*
+  - *Application gateways*    
+  - *Database* services (of many types)  
   - *Storage* (of many types)  
   - *Secret stores* (*vaults* of many types and capabilities)  
   - Commercial SaaS services  
+  - Domain Name Services  
   - ...and much, much more  
 * TVs  
 * Cameras 
@@ -22,7 +25,8 @@
 * Garage Door Opener systems  
 * Access *gates*  
 * Monitoring/alarm Systems  
-* Cars, trucks, buses, trains, ships, and aircraft     
+* Weather stations  
+* Cars, trucks, buses, trains, ships, and aircraft  
 * Utility meters  
 * Telecommunications infrastructure components  
 * Energy production, transmission and distribution infrastructure components  
@@ -43,6 +47,8 @@
 * Software/firmware update capabilities  
 * Reset processes  
 * Data leakage  
+* *Backup* features that amount to *Data leakage*  
+* *Sharing* features that amount to *Data leakage*  
 * Ability to review / audit implementation, configuration, and operational details  
 * ...much more  
 
