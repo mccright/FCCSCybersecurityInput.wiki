@@ -30,7 +30,7 @@ Cybersecurity qualities resist active and passive attackers.
 ### 'Cybersecurity' - What is it **_to you_**?  
 
 Use these resources to frame a quick discussion about the breadth of this topic: [https://intelligence.weforum.org/topics/a1Gb00000015LbsEAE?tab=publications](https://intelligence.weforum.org/topics/a1Gb00000015LbsEAE?tab=publications), 
- [https://en.wikipedia.org/wiki/Computer_security](https://en.wikipedia.org/wiki/Computer_security) and [https://en.wikipedia.org/wiki/Category:Computer_security](https://en.wikipedia.org/wiki/Category:Computer_security).  Or use then to help frame your thinking and teaching about this complex topic.  
+ [https://en.wikipedia.org/wiki/Computer_security](https://en.wikipedia.org/wiki/Computer_security) and [https://en.wikipedia.org/wiki/Category:Computer_security](https://en.wikipedia.org/wiki/Category:Computer_security).  Or use them to help frame your thinking and teaching about this complex topic.  
   
 
 Effective [cybersecurity](https://intelligence.weforum.org/topics/a1Gb00000015LbsEAE?tab=publications) is bound up in a complex technical, social, ethical, and legal ecosystem.  
