@@ -8,7 +8,7 @@
     * That increasing attack surface provides adversaries expanding opportunities to exploit vulnerabilities.  
     * Common design & implementation practices continue to produce weaknesses and deficiencies in the components of the underlying systems that we build and deploy.  
 * *We are losing control*  
-  * Consider: "*Who controls the technology you use?*" and "*who controls the technology that controls your data?*" 
+  * Consider: "*Who controls the technology you use?*" and "*who controls the technology that controls your data?*" "Why do you trust them to behave in your best interest?"  
 [https://github.com/mccright/rand-notes/blob/master/There-Is-No-Cloud.md](https://github.com/mccright/rand-notes/blob/master/There-Is-No-Cloud.md)  
 
 * *Vulnerabilities are all too common*  
