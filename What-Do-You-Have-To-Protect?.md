@@ -11,7 +11,7 @@ Review and discuss the following: "The Global Risks Report 2019 - 14th Edition" 
   
 
 ### Sometimes it is easier to just think about [the money at risk](https://www.weforum.org/centre-for-cybersecurity/)  
-The WEF Center for Cybersecurity reported recently that "Economic loss due to cybercrime is predicted to reach **$3 trillion by 2020**, and 74% of the world’s businesses can expect to be hacked in the coming year."  [https://www.weforum.org/centre-for-cybersecurity/](https://www.weforum.org/centre-for-cybersecurity/)
+The WEF Center for Cybersecurity reported in 2018 that "Economic loss due to cybercrime is predicted to reach **$3 trillion by 2020**, and 74% of the world’s businesses can expect to be hacked in the coming year."  [https://www.weforum.org/centre-for-cybersecurity/](https://www.weforum.org/centre-for-cybersecurity/)   A [2022 update](https://www.weforum.org/projects/coalition-to-fight-financial-crime) noted that "Illicit proceeds from criminal activity are estimated to account for 2-5% of global GDP (around $2 trillion USD)" -- a material financial loss to the rest of us.
   
   
 ### For many of us in a business context, the reasons are easier to understand:  
