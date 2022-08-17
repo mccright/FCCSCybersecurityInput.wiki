@@ -63,3 +63,4 @@ RESOURCES
 * Privacy Rights Clearinghouse [https://www.privacyrights.org/data-breaches](https://www.privacyrights.org/data-breaches)  
 * Data Breaches Reported to the State of Iowa [https://www.iowaattorneygeneral.gov/for-consumers/security-breach-notifications/](https://www.iowaattorneygeneral.gov/for-consumers/security-breach-notifications/)  
 * ';--have i been pwned? [https://haveibeenpwned.com/](https://haveibeenpwned.com/)  
+* Research related to hostile software [https://research.checkpoint.com/](https://research.checkpoint.com/)  
