@@ -1,6 +1,18 @@
 #### Some relatively-random cybersecurity incidents as an introduction  
 (use 'current' incidents... and there should be no trouble finding 'current' incidents whenever the session is presented):  
 
+* In early August 2022, [Check Point Software detected "*supply-chain attacks*"](https://research.checkpoint.com/2022/cloudguard-spectral-detects-several-malicious-packages-on-pypi-the-official-software-repository-for-python-developers/) that used 10 malicious packages on PyPI (*[The Python Package Index](https://pypi.org/)*).  PyPI is a repository of software components for the Python programming language (*pypi.org indicates that it had 615,673 active users on 2002-08-17*).  Most Python developers are familiar with the 'pip install' to download the Python components they need for any given application.  Following *responsible disclosure* by Check Point, PyPI removed the following Python packages:  
+  1. ascii2text -- executed a hostile script that identified local passwords and then uploaded them.  
+  2. Pyg-utils -- harvested users' AWS credentials  
+  3. Pymocks -- harvested users' AWS credentials  
+  4. PyProto2 -- harvested users' AWS credentials  
+  5. Test-async -- executed "probably malicious code"  
+  6. Free-net-vpn -- harvested the user's credentials  
+  7. Free-net-vpn2 -- harvested the user's credentials  
+  8. Zlibsrc -- downloaded and ran a malicious file  
+  9. Browserdiv -- stole the installers credentials  
+  10. WINRPCexploit -- harvested the user's credentials  
+  
 * In late July 2022, [Anurag Sen, @hak1mlukha](https://twitter.com/hak1mlukha) and [TechCrunch, Zack Whittaker](https://techcrunch.com/2022/07/22/justalk-unencrypted/) reported that [JusTalk and JusTalk Kids](https://justalk.com/) (owned/operated by Ningbo Jus/[Juphoon](https://www-juphoon-com.translate.goog/en/about/aboutus.html?_x_tr_sl=zh-CN&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=sc)) exposed what appeared to be all user mobile phone numbers (and [JusTalk 2nd Phone Numbers](https://play.google.com/store/apps/details?id=com.justalk.secondphone.android)), IP addresses, physical location, and message content via a rolling, 30-day, clear text log of all user interactions ([hundreds of GB of data for months, at least since Jan 2022](https://techcrunch.com/2022/07/26/justalk-spilled-millions-of-user-messages-and-locations-for-months/)). JusTalk [has around 20 million international users](https://techcrunch.com/2022/07/26/justalk-spilled-millions-of-user-messages-and-locations-for-months/), and [JusTalk Kids](https://play.google.com/store/apps/details?id=com.justalk.kids.android) has [over 1 million Android downloads](https://techcrunch.com/2022/07/26/justalk-spilled-millions-of-user-messages-and-locations-for-months/) so the data exposure is material.  Despite that long-running data exposure JusTalk [asserts](https://justalk.com/) end-to-end encryption -- In late July 2022 JusTalk still assures current, future, and past users that their data is *safe*: 
 >"Secure Data Encryption: Rest assured your calls and messages are secured. Only you and the person you communicate with can see, read, or listen to them: even the JusTalk team won't access your data!" 
 Quote viewed on justalk.com/ on 2022-07-27.
