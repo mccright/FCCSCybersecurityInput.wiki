@@ -57,7 +57,7 @@ _Physicists worry about decimal places, astronomers worry about exponents, and e
 
 Every discipline uses its own [heuristics](https://en.wikipedia.org/wiki/Heuristic) to identify what is '*good enough*.'[xkcd](https://xkcd.com/2205/)  
 
-I believe that information security doesn’t yet have a shared set of heuristics for determining what is '*safe enough*.'  'Information security' in the context of *corporate-America* remains an immature field and its practitioners have wildly varying backgrounds.  If we put a dozen risk analyses in front of a couple dozen information security practitioners and ask them which ones seem OK and which ones seem weak or suspect, we are relatively certain to get a wide range of responses.  In addition, the reasons underlying agreements and disagreements would likely share little to moderate consistency (on any level).   
+I believe that information security doesn’t yet have a shared set of heuristics for determining what is '*safe enough*.'  If we put a dozen formal *risk analyses* in front of a couple dozen information security practitioners and ask them which ones seem *OK* and which ones seem weak or suspect, we are relatively certain to get a wide range of responses.  In addition, my experience suggests that the reasons underlying agreements and disagreements would likely share little to moderate consistency (*on any level*).  As a result, I think that 'Information security' in the context of *corporate-America* remains an immature field and its practitioners have wildly varying backgrounds.  
 
 ***
 In your teaching about information and application security, & cybersecurity, it is sometimes useful to be relatively explicit about the context of any given usage of the term "security."  
