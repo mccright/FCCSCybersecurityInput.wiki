@@ -50,13 +50,13 @@
 * *Backup* features that amount to *Data leakage*  
 * *Sharing* features that amount to *Data leakage*  
 * *Extras* that accompany applications or games at installation (*or after*)  
- * *Trashware* that is not well-architected, -engineered, -implemented, or -maintained:  
-  * Adware: displays advertisements on your endpoint  
-  * Toolbars: Often browser add-ons that may expose new network interfaces and/or collect your data.  
-  * Browser extensions: *Integrated* into the browser and can provide risk-inappropriate features.  
-  * Trial software: *Just software* -- bringing any or all the risks listed above (*and more*)  
-  * Bloatware: Like "Trial software" above, but not just a trial...  
-  * Tracking software: Overtly hostile tracking features increasingly easily monitized
+  * *Trashware* that is not well-architected, -engineered, -implemented, or -maintained:  
+    * Adware: displays advertisements on your endpoint  
+    * Toolbars: Often browser add-ons that may expose new network interfaces and/or collect your data.  
+    * Browser extensions: *Integrated* into the browser and can provide risk-inappropriate features.  
+    * Trial software: *Just software* -- bringing any or all the risks listed above (*and more*)  
+    * Bloatware: Like "Trial software" above, but not just a trial...  
+    * Tracking software: Overtly hostile tracking features increasingly easily monitized
 * Ability to review / audit implementation, configuration, and operational details  
 * ...much more  
 
