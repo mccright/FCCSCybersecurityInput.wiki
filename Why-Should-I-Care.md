@@ -50,7 +50,17 @@ The top three crime types with the highest reported losses were business email c
 |  2017  | 301,580    |  $1.4 Billion*  |
 |  2018  | 351,937    |  $2.7 Billion*  |
 |  2019  | 467,361    |  $3.5 Billion*  |
+|  2020  | 791,790    |  $4.2 Billion*  |
+|  2021  | 847,376    |  $6.9 Billion*  |
+|  2022  | 800,944    | $10.3 Billion*  |
 * Rounded to the nearest million.  
+Table contents from: [https://pdf.ic3.gov/2019_IC3Report.pdf](https://pdf.ic3.gov/2019_IC3Report.pdf) and [https://www.ic3.gov/Media/PDF/AnnualReport/2022_IC3Report.pdf](https://www.ic3.gov/Media/PDF/AnnualReport/2022_IC3Report.pdf)
+
+For an update on BEC, see "[The Confidence Game Shifting Tactics Fuel Surge in Business Email Compromise](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RW14o4H)" (May 2023) from the Microsoft Threat Intelligence teams:  
+>Microsoft’s Digital Crimes Unit has observed a 38 percent increase in Cybercrime-as-a-Service targeting business email between 2019 and 2022.  
+
+See [their interesting write-up](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RW14o4H) on attackers’ theft of credentials using 
+of platforms like BulletProftLink, phishing-as-a-service like Evil Proxy, Naked Pages, and Caffeine to deploy industrial-scale phishing campaigns.  
 
 
 ### 2020 Numbers 
