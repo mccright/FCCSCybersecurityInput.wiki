@@ -36,6 +36,8 @@
 
 ## Key cybersecurity issues for many of these endpoints today:  
 * Increasing complexity (often masked by 'simple' administrative interfaces)  
+* User exhaustion with identity management  
+* 
 * Default passwords  
 * Weak passwords  
 * Weak encryption  
@@ -61,14 +63,13 @@
 * ...much more  
 
 **LEARNER RESOURCES:**  
-*What is out there?* - Shodan, search engine for Internet-connected devices [https://www.shodan.io/](https://www.shodan.io/), [https://www.shodan.io/explore](https://www.shodan.io/explore) and [Search for vulnerable Cisco router software](https://www.shodan.io/search?query=Cisco+IOS+Software%2C+IOS-XE+Software)  
-*Default Usernames, Passwords and IP Addresses for Surveillance Cameras.* 
+* *What is out there?* - Shodan, search engine for Internet-connected devices [https://www.shodan.io/](https://www.shodan.io/), [https://www.shodan.io/explore](https://www.shodan.io/explore) and [Search for vulnerable Cisco router software](https://www.shodan.io/search?query=Cisco+IOS+Software%2C+IOS-XE+Software)  
+* *Default Usernames, Passwords and IP Addresses for Surveillance Cameras.* 
 [https://www.a1securitycameras.com/technical-support/default-username-passwords-ip-addresses-for-surveillance-cameras/](https://www.a1securitycameras.com/technical-support/default-username-passwords-ip-addresses-for-surveillance-cameras/)  
-*How To Reset IP Security Cameras by Brands.* 
+* *How To Reset IP Security Cameras by Brands.* 
 [https://www.a1securitycameras.com/technical-support/how-to-reset-ip-security-cameras-by-brands/](https://www.a1securitycameras.com/technical-support/how-to-reset-ip-security-cameras-by-brands/)  
-*IP Cameras Default Passwords Directory.* By: Ethan Ace, Published on Feb 09, 2018 
-[https://ipvm.com/reports/ip-cameras-default-passwords-directory](https://ipvm.com/reports/ip-cameras-default-passwords-directory)  
-*Script to check IoT devices for default passwords.* 
-[https://information.rapid7.com/iotseeker.html](https://information.rapid7.com/iotseeker.html)  
-*Why should I care about all this IoT risk chatter?* 
-Read: "Understanding the Mirai Botnet." Proceedings of the 26th USENIX Security Symposium. [https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-antonakakis.pdf](https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-antonakakis.pdf)  
+* *IP Cameras Default Passwords Directory.* By: Ethan Ace, Published on Feb 09, 2018  [https://ipvm.com/reports/ip-cameras-default-passwords-directory](https://ipvm.com/reports/ip-cameras-default-passwords-directory)  
+* *Script to check IoT devices for default passwords.*  [https://information.rapid7.com/iotseeker.html](https://information.rapid7.com/iotseeker.html)  
+* *Why should I care about all this IoT risk chatter?*  Read: "Understanding the Mirai Botnet." Proceedings of the 26th USENIX Security Symposium. [https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-antonakakis.pdf](https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-antonakakis.pdf)  
+* *Issues in government's identity lifecycle needs:* Read: "Ten Actions Countries Should Take to Create a Digital-Identity Ecosystem." By Yiannis Theodorou, 2023-07-14.  https://www.institute.global/insights/tech-and-digitalisation/ten-actions-countries-should-take-to-create-digital-identity-ecosystem  and  "Deloitte Digital citizen survey: Global Sample."  In Nov–Dec 2022, Deloitte surveyed 5,800 individuals to understand their use of government digital services in 13 countries.  https://www2.deloitte.com/content/dam/insights/articles/in176014%5Fcgi%5Fdigital-citizen-survey/DI%5FDigital-citizen-global.pdf  
+
