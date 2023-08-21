@@ -37,7 +37,7 @@
 ## Key cybersecurity issues for many of these endpoints today:  
 * Increasing complexity (often masked by 'simple' administrative interfaces)  
 * User exhaustion with identity management  
-* 
+* Rapid and diverse evolution of *identity* and *identity lifecycle*  
 * Default passwords  
 * Weak passwords  
 * Weak encryption  
