@@ -163,6 +163,8 @@ Also from the same paper/same page, a table of key security metric concepts:
 
 
 ## LEARNER Resources:  
+"**Secure by Design**" -- Every technology provider must take ownership at the executive level to ensure their products are both secure by design and secure by default. [https://www.cisa.gov/securebydesign](https://www.cisa.gov/securebydesign)  
+"**CISA Cybersecurity Best Practices.**" [https://www.cisa.gov/topics/cybersecurity-best-practices](https://www.cisa.gov/topics/cybersecurity-best-practices)  
 "**NIST SP 800-160 Vol. 1.**" *Systems Security Engineering: Considerations for a Multidisciplinary Approach in the Engineering of Trustworthy Secure Systems.*  Date Originally Published: November 2016 (Last updated 3/21/2018) 
 By Ron Ross (NIST), Michael McEvilley (MITRE), Janet Oren (Legg Mason)  
 Volume 1 addresses the engineering-driven perspective and actions necessary to develop more defensible and survivable systems, inclusive of the machine, physical, and human components that compose the systems and the capabilities and services delivered by those systems.  [https://csrc.nist.gov/publications/detail/sp/800-160/vol-1/final](https://csrc.nist.gov/publications/detail/sp/800-160/vol-1/final)  
