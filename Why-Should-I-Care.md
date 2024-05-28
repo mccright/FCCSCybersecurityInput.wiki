@@ -58,6 +58,7 @@ The top three crime types with the highest reported losses were business email c
 |  2020  | 791,790    |  $4.2 Billion*  |
 |  2021  | 847,376    |  $6.9 Billion*  |
 |  2022  | 800,944    | $10.3 Billion*  |
+|  2023  |            | $____ Billion*  |
 * Rounded to the nearest million.  
 Table contents from: [https://pdf.ic3.gov/2019_IC3Report.pdf](https://pdf.ic3.gov/2019_IC3Report.pdf) and [https://www.ic3.gov/Media/PDF/AnnualReport/2022_IC3Report.pdf](https://www.ic3.gov/Media/PDF/AnnualReport/2022_IC3Report.pdf)
 
@@ -82,6 +83,10 @@ of platforms like BulletProftLink, phishing-as-a-service like Evil Proxy, Naked 
   * 17% involved malware [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)  
   * 22% involved phishing [DBIR](https://enterprise.verizon.com/resources/reports/2020-data-breach-investigations-report.pdf)  
 
+### Ongoing Lists of Breaches of "Unsecured Protected Health Information"  
+Your health care data is increasingly successfully targeted by cyber-criminals.  
+* "[Breach Portal: Notice to the Secretary of HHS Breach of Unsecured Protected Health Information](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf)" - As required by section 13402(e)(4) of the HITECH Act, the Secretary must post a list of breaches of unsecured protected health information affecting 500 or more individuals.  
+* USA Today database of "[Health Care Data Breaches](https://data.usatoday.com/health-care-data-breaches/)."  
 
 
 LEARNER Resources: 
