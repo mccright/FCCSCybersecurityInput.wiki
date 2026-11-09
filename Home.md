@@ -65,7 +65,7 @@ In your teaching about information and application security, & cybersecurity, it
 Here are some various ways to think about the concept of "security" (not an exhaustive list):  
 
 1. *Safety*, or a given means and/or source of security (problem with circularity here).
-1. *Safety*, or a guarantee or security (problem with circularity here).
+1. *Safety*, or a guarantee of security (problem with circularity here).
 1. *Safety*, or safety and/or security of the interests of a given organization, individual, thing etc. security (problem with circularity here).
 1. *To be safe*, or to provide for one's own safety via rescue, deliverance, or escape from a threat or harm.
 1. *Stability*, or the absence of change or movement, sometimes expressed as a condition of being firmly fixed.
